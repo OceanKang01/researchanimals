@@ -21,6 +21,108 @@
       "earningsDate": "2026-12-17 AMC (마감 후)"
     }
   ],
+  "2026-11-30": {
+    "date": "2026-11-30",
+    "lastUpdated": "03:13 AM KST",
+    "summaries": [
+      {
+        "ticker": "LITE",
+        "name": "Lumentum Holdings Inc.",
+        "price": 514.63,
+        "changePercent": 7.98,
+        "summary": "[AI 요약 대기 중 - 아래 원문 데이터 포함]\n\n- Lumentum Holdings Inc. (LITE) Stock Forecasts - Yahoo Finance: Lumentum Holdings Inc. (LITE) Stock Forecasts Yahoo Finance...\n- LITE - Lumentum Holdings Inc Volatility & Greeks - Finviz: LITE - Lumentum Holdings Inc Volatility & Greeks Finviz...\n- Lumentum Surges 55% in a Year: Should You Buy, Sell, or Hold the Stock? - TradingView: Lumentum Surges 55% in a Year: Should You Buy, Sell, or Hold the Stock? TradingView...",
+        "sources": [
+          {
+            "title": "Lumentum Holdings Inc. (LITE) Stock Forecasts - Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRVE3YkJzMkJROTRFM2ZEQUpfRWhLQUZOYmYwdzJBd0FlN3dNa2R2VWRNNk9hR3RFMlQ3am9tSldSWDhHX1NVZWdUdnhiYWJ2UjRhSlliMDlNcm4yVUtNaE5LWWRaQjhmT3h1TjFhVUg2dnMzZFN5aFpZYkhZTG54c2FRclo1eTFUM1Fia3pjRQ?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "LITE - Lumentum Holdings Inc Volatility & Greeks - Finviz",
+            "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPelFTU0MyamV1NGhDelpDX0M5ODRoQUNNY2ZLczVDTkQzTDBaekRJdVVUVXZEcVJQZWhsbWJ3Vk5CYWJZOFpYaGl3UEhleHpaVjJXdnp6YnYxQTlxS0VuMjh3RmUwaVk1QlhBTGdYbklCUEhPOHJVSWI3VG80OGNGQVdrQk5Hdw?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Lumentum Surges 55% in a Year: Should You Buy, Sell, or Hold the Stock? - TradingView",
+            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONVUta2RlaWs4U2lYS19FQTJ1elQ5V1lIbHU0M0loU1I3UFlTVmZPRWljWlJMSXplcjJyZUc1ckZKMUVOQlRhYURhTHMxUU1GN3lmQnBQb1pFLWRCU0NOajJObzEzTWdaTG52ak1wNFlTb1J4OVRWcWFyX08zanQwLTlySUZ6eGR0N2ZncWs3aHB5X2ZoTDlBd1BWUEtDSUJxUTNJb2pCN1ZseUNiRUFVcUxqMVdROEJrbVhwOU04OA?oc=5",
+            "provider": "Google News"
+          }
+        ]
+      },
+      {
+        "ticker": "INTC",
+        "name": "Intel Corporation",
+        "price": 57.4,
+        "changePercent": 5.38,
+        "summary": "[AI 요약 대기 중 - 아래 원문 데이터 포함]\n\n- Intel Corporation (INTC) options chain - Yahoo Finance Australia: Intel Corporation (INTC) options chain Yahoo Finance Australia...\n- Intel (INTC) Stock Price Target 2026 & Analyst Forecast - Benzinga: Intel (INTC) Stock Price Target 2026 & Analyst Forecast Benzinga...\n- Intel Corporation (NASDAQ: INTC) Investors: Bronstein, Gewirtz & Grossman Files Class Action Lawsuit – Lead Plaintiff Deadline January 12, 2027 - WBOC TV: Intel Corporation (NASDAQ: INTC) Investors: Bronstein, Gewirtz & Grossman Files Class Action Lawsuit – Lead Plaintiff Deadline January 12, 2027 WBOC TV...",
+        "sources": [
+          {
+            "title": "Intel Corporation (INTC) options chain - Yahoo Finance Australia",
+            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSzRoSjctYVNVTFBOWDN2bGdhNUExcHpiLUVGTDE5MUpnY1pSV0ZMek9VTVBKNDMya2JpRVBPd3lXX1hJNTYzVzRaTnQzTjVZQTdndy1Sak5fSXlyRnhxTzI4d3A3ekJmQ2Z6bXBPTVZlR3p6bkNWTjJaUi1jbTBZWU5ReGhadUZRWXhfTkRfTE5YUQ?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Intel (INTC) Stock Price Target 2026 & Analyst Forecast - Benzinga",
+            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ZY25pVVBkSF9GTXA0WWg2clBFd1l4MTVpWXZzNlFTUnlrRExrMlhQekNScG9hY2NCRTRMS093RklINUNXQXpZTXVXNE8tRm94QWFkMVZONzBKcE5qeFE?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Intel Corporation (NASDAQ: INTC) Investors: Bronstein, Gewirtz & Grossman Files Class Action Lawsuit – Lead Plaintiff Deadline January 12, 2027 - WBOC TV",
+            "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQNklpaEY3eVpnVjYzTWFkZkNYc05ieTdFel83WWdVWnlZT3d2VE9ydFBCSDBSUFpiclZFbG5KUkVGX2lrdWUwSzNfRllQejVBaHZaaXQyanVaaHhuLXJjLTNxV3dqc3ZIS0pDUEhMd1RqaUV1dTM2NUJ1a3hNcE9MUGlmdm9nM3J0N0czM1JGZFBXcEtOa0IxT1hTUW5VWXJhcG40MkNPZXFaclAwWnp5OW1tSzRaNkZrODg0TmtjZkMwcWtqWVlDQUM4aGwxSXN3N0xybHF4N1dnZ0swZVZzSnhFbGpFVXE1WmxOdDdlZDl0dWtWNnZTVHFRQXJqLVB3akxXY1ZBeDVZNGZ5dFkwZWlBOGlvMVNNeW9XdzZSZ29CdHhfbXZ2YXFaaXRlZjRCQ2NJakR4RkxBX0c2WXpJYQ?oc=5",
+            "provider": "Google News"
+          }
+        ]
+      },
+      {
+        "ticker": "AMD",
+        "name": "Advanced Micro Devices, Inc.",
+        "price": 424.54,
+        "changePercent": 4.56,
+        "summary": "[AI 요약 대기 중 - 아래 원문 데이터 포함]\n\n- AMD Versus NVDA Stock: AMD Is Coming For Nvidia’s AI Crown In 2027, Says Beth Kindig — Analyst Sees Two Chipmakers Heading For A Showdown - Yahoo Finance: AMD Versus NVDA Stock: AMD Is Coming For Nvidia’s AI Crown In 2027, Says Beth Kindig — Analyst Sees Two Chipmakers Heading For A Showdown Yahoo Finance...\n- SA Asks: What's the best-positioned chip stock right now? (AMD:NASDAQ) - Seeking Alpha: SA Asks: What's the best-positioned chip stock right now? (AMD:NASDAQ) Seeking Alpha...\n- 2,260 Shares in Advanced Micro Devices, Inc. $AMD Acquired by Sandler Capital Management - MarketBeat: 2,260 Shares in Advanced Micro Devices, Inc. $AMD Acquired by Sandler Capital Management MarketBeat...",
+        "sources": [
+          {
+            "title": "AMD Versus NVDA Stock: AMD Is Coming For Nvidia’s AI Crown In 2027, Says Beth Kindig — Analyst Sees Two Chipmakers Heading For A Showdown - Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSGZNSU9GU1pCRTU4cDBnNDJ0M3R4V3BodlFUbnlEbUhyamlURXp3dVFrZVVWUlhDZTdsYnRHZHlsZXdKSHoxTEpIWEd2MjExVVV1WlBBaENrbkZ0TUVEMTFleEpMLVJReU9uX3YzcDdSZm1UQmxEZFhKR21OZEVlVXJTWWdfUTlCZ1A4U2hOU29BdlVt?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "SA Asks: What's the best-positioned chip stock right now? (AMD:NASDAQ) - Seeking Alpha",
+            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPamdZeUllN0RZVmRla1dCa081QnZkNF9SQW9BcDI5OVVVT0ZaenVZUDdNWndpb25OcExubWVxUElLVmVuVmFHejRnOGpkNmhISTRtVWJudnhNOUFWN2ZSV1AwZHpDSlpldFNkOS1uTGFLdElLSTZoVzFTNGROekZveTM0MVNnekxINTAxSWtiSmVtaDR2Wnhr?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "2,260 Shares in Advanced Micro Devices, Inc. $AMD Acquired by Sandler Capital Management - MarketBeat",
+            "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQdFNtUHhrNWotRTZBVWc0dk9LLWJkZzZTRmdUWHdfZVh6Q1VpSnRkVFNPUHNTRjMwdlV0VzdRUWtQU0lWWU43X29tTEg1M0V1Zm9BZ1d6cjBvOFYxMGM1VlZrTDFLNi13ZnN6bWhwRDdPVXRkUGZ3WmZER0drOWJOaDJKZGQxc3lMYnlBakpiU0Z1WWJiV05SN3RFUkxndEgteXgzaU9EZy1XenhVZVV3dGRlM29XM1RBcUFXNngwbzBFemcxNnpfNk1CQnFOSmd0Mmhjc09lLU1sWnE5bFE?oc=5",
+            "provider": "Google News"
+          }
+        ]
+      },
+      {
+        "ticker": "MU",
+        "name": "Micron Technology, Inc.",
+        "price": 646.95,
+        "changePercent": 7.6,
+        "summary": "[AI 요약 대기 중 - 아래 원문 데이터 포함]\n\n- What Is Going on With Micron Tech Stock on Wednesday? - Benzinga: What Is Going on With Micron Tech Stock on Wednesday? Benzinga...\n- Billionaire-Led Hedge Funds Kept Gobbling Up Micron Stock in Q3 - Barchart.com: Billionaire-Led Hedge Funds Kept Gobbling Up Micron Stock in Q3 Barchart.com...\n- Micron (MU) Has Secured $32 Billion in Customer Commitments. Here’s Why That Matters - Yahoo Finance: Micron (MU) Has Secured $32 Billion in Customer Commitments. Here’s Why That Matters Yahoo Finance...",
+        "sources": [
+          {
+            "title": "What Is Going on With Micron Tech Stock on Wednesday? - Benzinga",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQS25kX3lFaktpdXJYNUw0SFdDV3lHUjdiX2xZSUxoUDlKYUJYNFFrY1dpbXh4VW9VN1I2TWZ0djRYT2Vnem43NlhRZXF1Vkl5aEFBeDdtWTNOWVBtOHpoMTJSNFVXbUNEUmRLWkpIaVlOV0RXUnFfbUlXNTFYUmgyaXZjUlVMMmJqSk5VOWVVc1pRUzVtaHVyTUFoSUNaak1JbmpaT1Njd1BwN2FVeThtcDFETndkUQ?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Billionaire-Led Hedge Funds Kept Gobbling Up Micron Stock in Q3 - Barchart.com",
+            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUjg2V0FyeDFGdEFjWE9rZTYzZGQ1anplajliU3pIeUN1WGNyWW43LXpaZ3dud0VnMlJMZXVpVzhEdUdqd3FKcDZVN2w1NjBYSlJ3U2Y2cE5LRlFBbU1UME4tZkUyVUVDMTVDQmpQcERPRERpVnFqNTZzSVhPZzZXMTRXaWNYb0xHbjl6NlkzYmk4Z3VQU1lUVXBYTHdlc25lZWtjYXFoYXpxeU0?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Micron (MU) Has Secured $32 Billion in Customer Commitments. Here’s Why That Matters - Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOamM0M051dndpNkFXREREWHBBdTF2a1RHSGotakFUQlpxNFhhRXRzOTBtdVZfXzBLMDgxdGdqNXZycnhKNzA1R1p0RzEyS212Y1poRTFUeHN5TmlTUmdyMFdza2FzQTVtSjVVTWt0TmJlc2I0ZmZ2MU5halRYbTZHbVVQazRpZndCelRkbkc4NlA4QlVlalNWLQ?oc=5",
+            "provider": "Google News"
+          }
+        ]
+      }
+    ]
+  },
   "2026-11-29": {
     "date": "2026-11-29",
     "lastUpdated": "02:54 AM KST",
