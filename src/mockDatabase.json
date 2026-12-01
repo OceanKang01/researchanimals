@@ -21,6 +21,108 @@
       "earningsDate": "2026-12-17 AMC (마감 후)"
     }
   ],
+  "2026-12-01": {
+    "date": "2026-12-01",
+    "lastUpdated": "10:30 AM KST",
+    "summaries": [
+      {
+        "ticker": "LITE",
+        "name": "Lumentum Holdings Inc.",
+        "price": 550.74,
+        "changePercent": 7.02,
+        "summary": "[AI 요약 대기 중 - 아래 원문 데이터 포함]\n\n- Lumentum Holdings Inc. (LITE) is Officially the #29 Stock Among Hedge Funds - Yahoo Finance: Lumentum Holdings Inc. (LITE) is Officially the #29 Stock Among Hedge Funds Yahoo Finance...\n- Lumentum: Getting $100 Of Marvell For Free - Seeking Alpha: Lumentum: Getting $100 Of Marvell For Free Seeking Alpha...\n- Lumentum Holdings Inc. Stock 12‑Month Price Target Cut to $1,012.42, Implies 97% Upside - TradingView: Lumentum Holdings Inc. Stock 12‑Month Price Target Cut to $1,012.42, Implies 97% Upside TradingView...",
+        "sources": [
+          {
+            "title": "Lumentum Holdings Inc. (LITE) is Officially the #29 Stock Among Hedge Funds - Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZFJVTnpkQlJaZUs3TEhIZDVWcVdxNUprZTB3WmJXUGZTWmpONFNKZC1kNVgtdmVfdXFVVkJsVTdpaWRDZzM0MWpNajV3dTVJYmpsaG5aRlZHLURHRmsyR3pYN1lEYWlJTGw5cVRrWUVSc2RSTmExYW5NYmF1ZGN6azNtenV3bXU3dzJhbkFiS19MNmJhZFJVODV3a0I2dUJ2NXRSMg?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Lumentum: Getting $100 Of Marvell For Free - Seeking Alpha",
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTU9NSmRvaUxZRDZwSnVmMnBaTndUeDd3YzV5dHpjU01Rd25USWl3cVpHakduUVlIS3czZkd5QVB0aUtEQXVPZkh4bVI4NVpMSEFBN0E5Vko2V19pOXcxRmVtZE1RN0lha0FRQ0JWTGJBYUpZZXlZNXVxM3pPTW9Ud0dGa2k4ekM5?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Lumentum Holdings Inc. Stock 12‑Month Price Target Cut to $1,012.42, Implies 97% Upside - TradingView",
+            "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNb21oVFRtbElPS1lLaTVYX201MmlHbEkxMnI4Tll0UEcwc3YtTUV5c2FuWXFmNTVvM3RzdHNjdkJaTjh6blNzT3duTGNnQ2xGQnc4Tk1MeXhNTmt2VjJpaW5hTEhONmZiQ1pOYzhCcGhqNkVBdlRISGhqRVZYSm0xeTE5Vm5lbGhnVjFIeUJLZG0yU2lfaXB5RlJhOHFLSTd1bjNlV0ZhaXVLM2JQMEhMc1Z0RElyZzVlUEVRX2lBTTRkOG9uOEpEendVRHNGRlJvaGZpaWhvUDdXZ0JfRGc?oc=5",
+            "provider": "Google News"
+          }
+        ]
+      },
+      {
+        "ticker": "INTC",
+        "name": "Intel Corporation",
+        "price": 59.2,
+        "changePercent": 3.14,
+        "summary": "[AI 요약 대기 중 - 아래 원문 데이터 포함]\n\n- Intel Corporation (INTC) is Officially the #7 Stock Among Hedge Funds - Yahoo Finance: Intel Corporation (INTC) is Officially the #7 Stock Among Hedge Funds Yahoo Finance...\n- INTC SHAREHOLDER NOTICE: Intel Corporation Investors with Substantial Losses Have Opportunity to Lead the Intel Class Action Lawsuit - PR Newswire: INTC SHAREHOLDER NOTICE: Intel Corporation Investors with Substantial Losses Have Opportunity to Lead the Intel Class Action Lawsuit PR Newswire...\n- Intel Corporation $INTC Stock: Coastal Bridge Advisors LLC Grows Position - MarketBeat: Intel Corporation $INTC Stock: Coastal Bridge Advisors LLC Grows Position MarketBeat...",
+        "sources": [
+          {
+            "title": "Intel Corporation (INTC) is Officially the #7 Stock Among Hedge Funds - Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSFBBcGJJektMYkZZNmZva1p4R19ILVlGZTVkdXd4N3J5UnZCV1hkdGJSUl9JRTl0SEZBMWJNSXEwandFM2pVZl94OWxheFNMVUdqazBEdndKZWRBVjVyc0RGMTRMSERKYkZBUWtzeFhER2txeVVoSU5DRFU0OHd0WnFLZ1NSYXZGMHJzNUd4SklWUXphTmpkOUhlbGU0bWJQOXc?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "INTC SHAREHOLDER NOTICE: Intel Corporation Investors with Substantial Losses Have Opportunity to Lead the Intel Class Action Lawsuit - PR Newswire",
+            "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOdVF5SEdMNk40WnJveVVoTWFNQUNUcGZiN1B0RnUtTWFVR253WXg5SE9DeDRoNF84U05kVkxMMkUzbU55X29Xb21ZelJ3RHlnTVB5M25aSmxpYUxteWhOWkV3U013QW9fcG5xQU5yejgwMDVHNlllTDRkVWVCZTM0aFJDU1JQc2tBSmR1ZUxpa0hTajZ2SUZtRjhydHV6clFzRWUzc2tGa2FhX1VqdkwtaHBnNDNvWFhXR3A3Y2FSU2E1b1VMRThTMGRkNEpqd25rTkdsSUhTQjR6RVVrcU5QTk5KWEwtbGhSVXBKZHZpbkR6V1ZoajZveHJLZ1FYZ2wzNXpIdFlhUXIzVXBhZEhlaW0xR1hxQQ?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Intel Corporation $INTC Stock: Coastal Bridge Advisors LLC Grows Position - MarketBeat",
+            "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMlBVZzFUWWdGZlNabDdjME5RWlNqaUtmdjA4RFc2VUN1b1BOQzB2VThZNnExWUtXYVhKandUUWNnYkczcDg2X3BQQWM2d2dZenBvTDdoUTlxdW1wbndmOVJKRFpzUTdvZ1d5eXViTGhxN1U5bGU3NjY5WmVmZW5FSnlOeVVMdE5ZaVh0ck5PSFFVREZ4N3JXNEhVS0FabkpFcUE0Zzl1ZmxMU21xbXRiQXVQTkY2SGRrdk5YQXFEQ0k4a2JHTkQ1d1BDR3A?oc=5",
+            "provider": "Google News"
+          }
+        ]
+      },
+      {
+        "ticker": "AMD",
+        "name": "Advanced Micro Devices, Inc.",
+        "price": 427.78,
+        "changePercent": 0.76,
+        "summary": "[AI 요약 대기 중 - 아래 원문 데이터 포함]\n\n- Advanced Micro Devices (AMD) is Officially the #13 Stock Among Hedge Funds - Yahoo Finance: Advanced Micro Devices (AMD) is Officially the #13 Stock Among Hedge Funds Yahoo Finance...\n- Advanced Micro Devices vs. NVIDIA: Which Artificial Intelligence Stock Is a Better Buy for 2027? - The Motley Fool: Advanced Micro Devices vs. NVIDIA: Which Artificial Intelligence Stock Is a Better Buy for 2027? The Motley Fool...\n- AMD Stock Is Positioned for a Major Rally in 2027 - Yahoo Finance: AMD Stock Is Positioned for a Major Rally in 2027 Yahoo Finance...",
+        "sources": [
+          {
+            "title": "Advanced Micro Devices (AMD) is Officially the #13 Stock Among Hedge Funds - Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaTdXQUtDMXhUSjR5OVdZSXB4YWhjV3JGUzR0OVViNjBuekxQV3I1VWNUUGRMLUhRMTNRcndSaUdEZHFrQTJGVkhMQXVZUHZ5NTdZTFZiX2hFaW9uNnJFd3pPd2UtbDJPZWdYclkzVUg2NkRNNWNZcnVKMnhkVWdSMDNmNXctSUxzbGh2NDRNMDI0VlhJaDNlT0pTWFBndFk4ZnVUMQ?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Advanced Micro Devices vs. NVIDIA: Which Artificial Intelligence Stock Is a Better Buy for 2027? - The Motley Fool",
+            "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxORHIwM3Z4bjdqU1FfLUV4a2djM3U3TWhadXBfa2JBdm5ZRnAzRVFVSi16bHpBY1Vwc0VJWXVSNVNhbEtlblVKdXpSMnRMQzg3V2R4Rm1PMzh4dF85S21QZEExc1lTMEFEUlRwVzZ4VWJhYnBBMHhuTll2NEFRRGptaUpXYi0ybm9FWlNJRlRyOFEtWWRwNFd6RHRCek16OE9lemJnSDFxN09wN3VxcDI3QjVZMzVfY0NaVEN1bVVtSFA3MXlBMWZVWnRXM3VLMi1iMkstSWRNejEwYU9oV0RV?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "AMD Stock Is Positioned for a Major Rally in 2027 - Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTTBKeFQ0WWhVcGxKR3dGa3JqcTUwWVFFV295aHl3aTBxV2ZVNS1EQ2pNWjNkS3U5d2MyX3BmdVBHblR3eGVCUDBBcEl0a1VJcEtaZFpBSVZ0SU1DT3hRSEREY1hCUFBjSFRLbXlNODRmV09vX1FvdmFSMWQ5SzRvZE80M2RkVVRvUTcxeW9MUFRfdW1IZkZaUUlhNjZ1QQ?oc=5",
+            "provider": "Google News"
+          }
+        ]
+      },
+      {
+        "ticker": "MU",
+        "name": "Micron Technology, Inc.",
+        "price": 690.46,
+        "changePercent": 6.73,
+        "summary": "[AI 요약 대기 중 - 아래 원문 데이터 포함]\n\n- The Bottom Is Not Close To Being In For Micron (NASDAQ:MU) - Seeking Alpha: The Bottom Is Not Close To Being In For Micron (NASDAQ:MU) Seeking Alpha...\n- Why is Micron Technology stock up 6.4% today? - Traders Union: Why is Micron Technology stock up 6.4% today? Traders Union...\n- Zacks.com featured highlights include Micron, NVIDIA and Microsoft - The Globe and Mail: Zacks.com featured highlights include Micron, NVIDIA and Microsoft The Globe and Mail...",
+        "sources": [
+          {
+            "title": "The Bottom Is Not Close To Being In For Micron (NASDAQ:MU) - Seeking Alpha",
+            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWGZPbGNqbXZ6V3RfZlJCRmx3T2FDdGtaNklLdlV6YUlLcjhlUlIwV1dlUWdRbWlxQ3MxX2tMY1ZmRmtwZjJyQjVfZmJzY3BOMTk5QUpocDBfcmZycVY0eUFQdlZGRTd5OWNCdzNoZVJCckpWLXNNS190SVVWUklXbDV5ekpoMzF6ejZNSVdvc0I?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Why is Micron Technology stock up 6.4% today? - Traders Union",
+            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObVdxT2VqR1BDSU15c29ETG1zcm5QWGtoOWVYbmhHMlJrQlhIYkwwNEVSLS1oN1habi1pZnNWeGZTTjVyanFvMkdEWlFvNXVhSjhucTdtT1c2bkM0RHRrN1J0VVlCNExBaURmQjltV2JXS1ZTTi1xdFM2SmR3eWZwU2hCMEhFUmQ0ZlBWNA?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Zacks.com featured highlights include Micron, NVIDIA and Microsoft - The Globe and Mail",
+            "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNWFdDTGdoMmhrdE03c1JEaWJuX3F6eDVVS0YwVW9UV0xNWWhfX2JndXdLNDVaY2ZfajhJTHZsMDVoVnpycmp3MlhuWVFfWTZTQzZkSjJXbjZLNmNYN0hlUFcxMEV5Y01VZlpQcWRBTk1peDl6Ujk2SGJYeHBFTjhRZjEtS3dzaS1sMlFodDRIejJLQVhMNVQ2OW9xcVVLTzAtLTQ5NmQyOTlpOEhGdXE2bWFDWHlKUGlaTGRteHJaNVlnbnJFVHhmRDYzSDVMOHhaZ2ZVU0ZQdjl0NGRQT0lHNQ?oc=5",
+            "provider": "Google News"
+          }
+        ]
+      }
+    ]
+  },
   "2026-11-30": {
     "date": "2026-11-30",
     "lastUpdated": "03:13 AM KST",
