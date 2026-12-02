@@ -21,6 +21,108 @@
       "earningsDate": "2026-12-17 AMC (마감 후)"
     }
   ],
+  "2026-12-02": {
+    "date": "2026-12-02",
+    "lastUpdated": "05:18 PM KST",
+    "summaries": [
+      {
+        "ticker": "LITE",
+        "name": "Lumentum Holdings Inc.",
+        "price": 582.65,
+        "changePercent": 0.4,
+        "summary": "[AI 요약 대기 중 - 아래 원문 데이터 포함]\n\n- Lumentum Holdings Inc. (LITE) is Officially the #29 Stock Among Hedge Funds - Yahoo Finance: Lumentum Holdings Inc. (LITE) is Officially the #29 Stock Among Hedge Funds Yahoo Finance...\n- Marvell’s $11B Lumentum Synergy Target Divides Analysts Despite Stronger Growth Outlook - Benzinga: Marvell’s $11B Lumentum Synergy Target Divides Analysts Despite Stronger Growth Outlook Benzinga...\n- Marvell: A Hypergrowth Stock, But The Lumentum Merger Is Testing My Conviction (MRVL) - Seeking Alpha: Marvell: A Hypergrowth Stock, But The Lumentum Merger Is Testing My Conviction (MRVL) Seeking Alpha...",
+        "sources": [
+          {
+            "title": "Lumentum Holdings Inc. (LITE) is Officially the #29 Stock Among Hedge Funds - Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZFJVTnpkQlJaZUs3TEhIZDVWcVdxNUprZTB3WmJXUGZTWmpONFNKZC1kNVgtdmVfdXFVVkJsVTdpaWRDZzM0MWpNajV3dTVJYmpsaG5aRlZHLURHRmsyR3pYN1lEYWlJTGw5cVRrWUVSc2RSTmExYW5NYmF1ZGN6azNtenV3bXU3dzJhbkFiS19MNmJhZFJVODV3a0I2dUJ2NXRSMg?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Marvell’s $11B Lumentum Synergy Target Divides Analysts Despite Stronger Growth Outlook - Benzinga",
+            "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQaTBfRUZNQWdzbFNEazlHNThZNFBmOGVRZnhLV1o4VmZ2UGZIQURieE9oUHNkMzlQcEQxSXhiUU5nZlFQbnNJMkgwRWROZGVNT1BJRTZtMHpzcXU0YkVlZkxXcnF2ZXdibmJSSzJua0h0SW1zZEJyMDZQOGxXUWFoenpnNWU2b2pGYW9DNVJ3Wkp2T2s5eE4wUWF5YVdqdjFTX3U2Zzl0ZE5BenJCQXB1Si1zQXFYSHYxUDFIRVAybTNmeDloSW1pWTNVV3RCUU5jQ05GYUh4bU9reDRQc2JJQmJ6UzJRVGVkUmFja20xVGJsZw?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Marvell: A Hypergrowth Stock, But The Lumentum Merger Is Testing My Conviction (MRVL) - Seeking Alpha",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPd08zMlhzRWRjbGZiN2lxVVgweHZZMjBUcTFMMFFnZWhNZldRSkJIU1JMUmh5SHYteFBRdmNwenM1SEVINE9QZkVtNjZrVTFwSmc0X3VQbFBDd3p2dUIyeUhZV3FkNmVQc2pkQzZBbkhUa1N1dERGaVFjd2RsYzFGT1NFTUJJaHFYbXRucklnUjBkT2RIVnFMSHIweEg2dlduYjV6TW5LRnFaX0tFeUxhM0djcHBTRXlO?oc=5",
+            "provider": "Google News"
+          }
+        ]
+      },
+      {
+        "ticker": "INTC",
+        "name": "Intel Corporation",
+        "price": 60.18,
+        "changePercent": -3.77,
+        "summary": "[AI 요약 대기 중 - 아래 원문 데이터 포함]\n\n- INTC Investor Alert: Intel Corporation Securities Class Action Notice - Contact Levi & Korsinsky - Morningstar: INTC Investor Alert: Intel Corporation Securities Class Action Notice - Contact Levi & Korsinsky Morningstar...\n- Intel Is Down 58% From Its 52-Week High. Is INTC Stock Destined to Double in 2027? - 24/7 Wall St.: Intel Is Down 58% From Its 52-Week High. Is INTC Stock Destined to Double in 2027? 24/7 Wall St....\n- Intel (INTC) Unveiled Core Series 2 For Real Time Edge AI - Yahoo Finance: Intel (INTC) Unveiled Core Series 2 For Real Time Edge AI Yahoo Finance...",
+        "sources": [
+          {
+            "title": "INTC Investor Alert: Intel Corporation Securities Class Action Notice - Contact Levi & Korsinsky - Morningstar",
+            "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQNHI3NEx5M3ZnWW02OERlVkxOTTVqZ2hRZHhyZDJlY0Qxak8wSFdZalVKb0x5Qms0UGlhZGUyTGN6Y25XaDF5WEdJaUNLQ2hjX19KbW90dS1qNjdLUTNQamR4aHNnUDlnYnpJTEpIek5LU0ZHeHFqUmlENVF0b0tTWjRoV0lSTExSUmI3b19DRHM2Tm12T0tsWGJpODNmMERraUZJbkFpY3F4OWdpME9HSlJQa0JFVkRTRWpZYzNNLVRiZVo2di1XV2JSaWZScjRhcER5Q3RFSHRuYXBNTU1HSFUwZzdQNjA?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Intel Is Down 58% From Its 52-Week High. Is INTC Stock Destined to Double in 2027? - 24/7 Wall St.",
+            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUlpIVms0Y1dNbFdfQ0NSQzZ5c0o4UElHTEhxaXRURW1nZUtLdGRkNHlUU1pWTkVPWGlDbFVucEQyOTZFbF9waHdiVjREb19KN0JBdHdsdzhickozM2VGTzRTY1lTcEphTGZFN21JUDJ0eVBmcS11c2pzc1Fhb1pRaTZ5ckhvam4zdGM4NUFqUTlndU01NzJkWUVGRFRYZjhUYVVrb0VmZThQajJWQWRwRnJsSEFYd1hEdUxrRFpmU3g?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Intel (INTC) Unveiled Core Series 2 For Real Time Edge AI - Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORHZYNmR3TnIybnlZbGVQeTI1SWJVU2FXRlJ1VmNGYy0zaEhTT1B1TGxzeC1MRFdJX0lZTUtnOTJEbkc4Z0VSaFA2MVh1RHpVNklRMFN0UnBRVEJwdWlEVlFxRWdJS0hDNnFwSDJMNlFxMzA2Z2FySkFCalQtQlR3WXNaZ2phN2V3T3lna0x0c3AzeUo4WHFBQUp1MA?oc=5",
+            "provider": "Google News"
+          }
+        ]
+      },
+      {
+        "ticker": "AMD",
+        "name": "Advanced Micro Devices, Inc.",
+        "price": 458.46,
+        "changePercent": -1.13,
+        "summary": "[AI 요약 대기 중 - 아래 원문 데이터 포함]\n\n- Don't Panic Over the AI Sell-Off: 4 Chip Stocks to Buy on the Dip - The Motley Fool: Don't Panic Over the AI Sell-Off: 4 Chip Stocks to Buy on the Dip The Motley Fool...\n- AMD makes a major move in its battle with Nvidia - Yahoo Finance: AMD makes a major move in its battle with Nvidia Yahoo Finance...\n- What's Going On With AMD, Intel, and Broadcom Stocks Wednesday? - Advanced Micro Devices (NASDAQ:AMD) - Benzinga: What's Going On With AMD, Intel, and Broadcom Stocks Wednesday? - Advanced Micro Devices (NASDAQ:AMD) Benzinga...",
+        "sources": [
+          {
+            "title": "Don't Panic Over the AI Sell-Off: 4 Chip Stocks to Buy on the Dip - The Motley Fool",
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ0pySnhMbTFxcF9va1JxTkFIRjRQa2RKWko4LUNES2VvSG5rX3M0S184cnQ5VS1SclZMN29RaXdyZDIwLTNsY3hBMUhnRVRKZFJvZ0drRW1SWllSV29IalhnRGJ0T1I5dzJfWXBPaGhicUVWUmU1UG5Oa0ZNYUttS2tJUmYzOHN5MTMzZlZWQTgzSklZYXZwamhaajRWLS1fNUctbFVEQWtMZm9oVzJ2dWJZWQ?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "AMD makes a major move in its battle with Nvidia - Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOX0VCRlpjUUpXNEVfazJEbFdvR1hzREF5OTZzeEFZcTVTOUdxejRxaVREUXFMbXZOUnRLV3lhczd1OTJTVmQwaFRIcDRwTkNfaUJ1WlA2MWRGNmRRcTdnMkRKaU1oeU5zSlh2SGNPX1QtOFlUYTZIVDNDazNJaUdPWFpKU0J2T0w2X0JDdnl1NUp5ckFlRVE?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "What's Going On With AMD, Intel, and Broadcom Stocks Wednesday? - Advanced Micro Devices (NASDAQ:AMD) - Benzinga",
+            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPX0NMd1JCWFhMdkk4UmhNSkdEZFk2eE9ESHZMYS00VlhDdW1qMUlDS1N3dzF5b0JNU25DWWJzcTFUUU90dHp3cldZOWtSbi1EcVJTcXBGbnd5SllGZTQ4Wm9VOE9XZmJFU054WXB2cldvd0oxa2M1OFZ0WFJCQmE1cnBRSFR0VkFVODFjZUpTZzNlWGp5SjAwTkxNbEQ0cTFHd0V0aWRRVVZHcWpYcVQ5ZDZR?oc=5",
+            "provider": "Google News"
+          }
+        ]
+      },
+      {
+        "ticker": "MU",
+        "name": "Micron Technology, Inc.",
+        "price": 731.99,
+        "changePercent": 0.06,
+        "summary": "[AI 요약 대기 중 - 아래 원문 데이터 포함]\n\n- Micron Falls 24% in Three Months: Why Investors Should Hold MU Stock - TradingView: Micron Falls 24% in Three Months: Why Investors Should Hold MU Stock TradingView...\n- Why Is Micron Technology Stock Falling Wednesday? - Benzinga: Why Is Micron Technology Stock Falling Wednesday? Benzinga...\n- Why I Would Not Buy Micron Right Now - Seeking Alpha: Why I Would Not Buy Micron Right Now Seeking Alpha...",
+        "sources": [
+          {
+            "title": "Micron Falls 24% in Three Months: Why Investors Should Hold MU Stock - TradingView",
+            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUDY0aDBRU2Qzc21IUjNaczVTb25PTXFzZDVMLW5xVW95MXpfWW9rdFg2Q1hUZ2J1UHVjZW5lZWREUmowZElZanJrX2JXNTNvcTJkeUQ1QUtTbzNLUnp1NXloN05qTmMwQUhGV1JsSmZ5S2VzRzhnNHg1ZFFOSzM0ZmItNmJLVHNveGk5MzNaMF93ZjY2b2E5eDl0SUdXY3B3b2N3Wi1idnkyWHlVUmtFMlpPX0xKWVVKZEMyVFhPaw?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Why Is Micron Technology Stock Falling Wednesday? - Benzinga",
+            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNDdpQzVHVjAzREU2d2xOX0J3czVqZkhIR01UckVxajhacEM1S2R3Nm1Tak1BSE5PVy0xaEVZSHdXeXAxZWFKTEJwaXZGbWRRTEdrQ1VqX2piS3pvaXpyZVpUaFAyMWVqVGNxU2MwZy1nUEc2UlVEX0lkM2dnMkRPVFdwY21nVzRwN3hCX2tOdGdZdWtVMk94N05kTnRQTTFUZkVmZTRR?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Why I Would Not Buy Micron Right Now - Seeking Alpha",
+            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWEFqdXBZaHlTTEFYVUhQQnBqQjdOdU5UUWhHYzZZSlU1MFRxdGxjMGNWU1ZGOUhMdzRxdmxjMGVXMHdFTUlmN2ZZMF9seDVra0w1ZENfRG15cTlqdUtjLTMyOWh5bWhxQVh5bHRRMXFQOENDR2tVWlB2MVhCa0hlQkVvLWIzTEJUYmk5cnQ4aw?oc=5",
+            "provider": "Google News"
+          }
+        ]
+      }
+    ]
+  },
   "2026-12-01": {
     "date": "2026-12-01",
     "lastUpdated": "10:30 AM KST",
