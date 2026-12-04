@@ -21,6 +21,108 @@
       "earningsDate": "2026-12-17 AMC (마감 후)"
     }
   ],
+  "2026-12-04": {
+    "date": "2026-12-04",
+    "lastUpdated": "10:57 AM KST",
+    "summaries": [
+      {
+        "ticker": "LITE",
+        "name": "Lumentum Holdings Inc.",
+        "price": 612.64,
+        "changePercent": 4.31,
+        "summary": "[AI 요약 대기 중 - 아래 원문 데이터 포함]\n\n- Lumentum Holdings Inc. (LITE) is Officially the #29 Stock Among Hedge Funds - Yahoo Finance: Lumentum Holdings Inc. (LITE) is Officially the #29 Stock Among Hedge Funds Yahoo Finance...\n- Lumentum (LITE) Down 14.7% Since Last Earnings Report: Can It Rebound? - Nasdaq: Lumentum (LITE) Down 14.7% Since Last Earnings Report: Can It Rebound? Nasdaq...\n- AAOI vs LITE stock comparison - side by side - Quantisnow: AAOI vs LITE stock comparison - side by side Quantisnow...",
+        "sources": [
+          {
+            "title": "Lumentum Holdings Inc. (LITE) is Officially the #29 Stock Among Hedge Funds - Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZFJVTnpkQlJaZUs3TEhIZDVWcVdxNUprZTB3WmJXUGZTWmpONFNKZC1kNVgtdmVfdXFVVkJsVTdpaWRDZzM0MWpNajV3dTVJYmpsaG5aRlZHLURHRmsyR3pYN1lEYWlJTGw5cVRrWUVSc2RSTmExYW5NYmF1ZGN6azNtenV3bXU3dzJhbkFiS19MNmJhZFJVODV3a0I2dUJ2NXRSMg?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Lumentum (LITE) Down 14.7% Since Last Earnings Report: Can It Rebound? - Nasdaq",
+            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQW9hbjZyUmdKWm1KbE5HV2x1OGo2VWYxaGVRN1FKbm95anp5eG9Jak12Y2JudWQxY1lZWHJDOUdUOVcybFF4a19uTHo3ZF96eGtzc0JwMExhYmhLTEM3RjlwYVM4SEhOUk1Tb1BHSkU1ajRDMUptTzJEcFlHUmZsc3draXRIdFpUN1dVTmEyVXhnNEJ6?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "AAOI vs LITE stock comparison - side by side - Quantisnow",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAxLVhjVGVmcDV4X0ROMks4Z2RFZ19qZ2xSTngtSjdqbXBVbW1EZnJEZ003UExadTFLNlZlY0xGVW1XUTJQdDF3UVI2NVB6aXVxcHVCYk1zX3ZndWs?oc=5",
+            "provider": "Google News"
+          }
+        ]
+      },
+      {
+        "ticker": "INTC",
+        "name": "Intel Corporation",
+        "price": 63.06,
+        "changePercent": 4.23,
+        "summary": "[AI 요약 대기 중 - 아래 원문 데이터 포함]\n\n- Intel Corporation (INTC) stock price, news, quote and history - Yahoo Finance Australia: Intel Corporation (INTC) stock price, news, quote and history Yahoo Finance Australia...\n- Robbins LLP Urges INTC Investors Who Lost Money Investing in Intel Corporation to Contact the Firm About Leading the Class Action - PR Newswire: Robbins LLP Urges INTC Investors Who Lost Money Investing in Intel Corporation to Contact the Firm About Leading the Class Action PR Newswire...\n- Intel CFO says some foundry clients considering equity investment (INTC:NASDAQ) - Seeking Alpha: Intel CFO says some foundry clients considering equity investment (INTC:NASDAQ) Seeking Alpha...",
+        "sources": [
+          {
+            "title": "Intel Corporation (INTC) stock price, news, quote and history - Yahoo Finance Australia",
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1zNHRpeG84ZXJDRVAwNXRCVldYYkJFd1VwQkFjcU4wdXNTS1BMRElRanpkNG5JOXVqNWJFMVhlTE03QlI0OVhmczdEM1ZrVldRQ2c?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Robbins LLP Urges INTC Investors Who Lost Money Investing in Intel Corporation to Contact the Firm About Leading the Class Action - PR Newswire",
+            "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOZ1djZVpXVHoxdGtLVzhQSmQ5UjBja2RjdEk2OWxiOWpuVWdOWC1zZDZ5all0bGxwOS1ZcnhXWmhTY3dPQklZWXE2UnktR2FQbE94OEVib0hNa01ZYVhETENtVGtwWUszQVZ4N290ajRuZXdBSTlwbjQ1YzdEUFgyTVZQbUVJWl9NNFpmVzRVNkxhOGxiSjBrRlhWQ3hfMzJwWnA0WFZfTHlfUlBnYkZsOFFOQmFVV3lTU21PZEtVOElLTnlmSlBlQWlqV3hjN0hLcWZnQ1hBeU9FVzMxTlgxcHNHSGttc0ZCcUl0aXRzQnMwYlBtUndZVnFLSmk5anlPemRqbjlaYW0wbm9xWjBUeXgySQ?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Intel CFO says some foundry clients considering equity investment (INTC:NASDAQ) - Seeking Alpha",
+            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcHg1bVhIRm9BdlFjanZadXlYU0FXMzFaX1hKVDlFUnUzRElwZDlkVUIzZ2JYTEZOSHdscy1EVmdmUXdHaWVNQXVXNE52TzJ2TXJqdmhjRXlIQm56ZXZkbThDcEFfZHlheWZRVzlndkp6ZXZaay1NajlHODlQMld5Y2M2bVNyZGhod0ViT3E4N0RxUG5MY055THEzUktaLTIyTzBPMUFn?oc=5",
+            "provider": "Google News"
+          }
+        ]
+      },
+      {
+        "ticker": "AMD",
+        "name": "Advanced Micro Devices, Inc.",
+        "price": 490.43,
+        "changePercent": 7.14,
+        "summary": "[AI 요약 대기 중 - 아래 원문 데이터 포함]\n\n- NVDA, CRWV, ORCL, AMD, AVGO Stocks Plunge After Report Says OpenAI Trails Internal Sales Target - Yahoo Finance: NVDA, CRWV, ORCL, AMD, AVGO Stocks Plunge After Report Says OpenAI Trails Internal Sales Target Yahoo Finance...\n- AMD Vs. Nvidia Stock: A Look At Who Has The Edge Heading Into 2027 (NASDAQ:AMD) - Seeking Alpha: AMD Vs. Nvidia Stock: A Look At Who Has The Edge Heading Into 2027 (NASDAQ:AMD) Seeking Alpha...\n- Advanced Micro Devices (NASDAQ:AMD) Shares Up 7.1% - Here's Why - MarketBeat: Advanced Micro Devices (NASDAQ:AMD) Shares Up 7.1% - Here's Why MarketBeat...",
+        "sources": [
+          {
+            "title": "NVDA, CRWV, ORCL, AMD, AVGO Stocks Plunge After Report Says OpenAI Trails Internal Sales Target - Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTzlvNG1YZ21mTkJGdHdtUnBHRTVkZzJpRndQemdaVVUxQmF4cjNkcWN5Vnp1Y3N2MGNEcDRWSUREOS1qR1Rjb0VmLTJ1UHc5b3FqOERnb2tQYUJMLXk4Z1VoTmFJdFNybkNOUjdpdDE4SHFKeGtGYl8yZm4xcGdmSUxpM1prUmdWQ3F2UUVfVk9wdw?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "AMD Vs. Nvidia Stock: A Look At Who Has The Edge Heading Into 2027 (NASDAQ:AMD) - Seeking Alpha",
+            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcVNIcUpwQUVRZEtCamVPXzRCaUZ0WDh2blYwSWl6SGsyVkRYSzBzb0JzYndBbXRrTmxxMnNQMDBZZk1oY250WFJjS0FGTmdUUGxfenRpdFNlUTlpcGVRUHpXWTVUUkEyNjg4MHRGbGFfWl9YWjdmdFltQ1lYQ3JVOHpUWWE4LVB1ZHFhYy10cEZMT1ZLbGgxVFZSVks2SW8wbDZ1V3dkZkI?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Advanced Micro Devices (NASDAQ:AMD) Shares Up 7.1% - Here's Why - MarketBeat",
+            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeXpnV2JjZDVsYXpIY3RlSlY5NV9rdkpCc3NRa2sxTWJjLS1pb1RueU9jcXFEMGQ2VEdBV3pEQVFHZ0Y0eGpPMFRvWnVhSE1sWm4wS3RmUW83WmVZT0NETVRqaFVPVEczMUdBRU0tMmk2N01BSWZfXzYydnduWUw3cTYzQU5YalFhbWppc0JsX1VpRTZsMEtJa0tBNEVSeV9BTVpsSHhULVhtaVJxbC1rbzV1UHNwVVk?oc=5",
+            "provider": "Google News"
+          }
+        ]
+      },
+      {
+        "ticker": "MU",
+        "name": "Micron Technology, Inc.",
+        "price": 761.1,
+        "changePercent": 5.78,
+        "summary": "[AI 요약 대기 중 - 아래 원문 데이터 포함]\n\n- Micron (MU) Stock Is Trending in Pre-Market: Here's Why - TradingView: Micron (MU) Stock Is Trending in Pre-Market: Here's Why TradingView...\n- Goldman Sachs Upgrades Micron Technology to Buy from Neutral - Nasdaq: Goldman Sachs Upgrades Micron Technology to Buy from Neutral Nasdaq...\n- Goldman Buys the Micron Dip, Cools on Seagate's Rally - Benzinga: Goldman Buys the Micron Dip, Cools on Seagate's Rally Benzinga...",
+        "sources": [
+          {
+            "title": "Micron (MU) Stock Is Trending in Pre-Market: Here's Why - TradingView",
+            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQ0JfV016SFhRXzdTLUxGRVZjM3VxZ0laTDB1ZmViTE5mSUFPTWhfdExUZnh5dkJ0WjUxRW5IakxqazA4T2N2QmFoeGwwakpBOTNPRVp6c2E1bHdwbVRWWlBwMUJseFRpRVJqcFdLcjgwN290NDI3TXo1a3l2TlBCamVJWHBmTWZlX2tmWDR1X0dEZEV6UzNhWGtUU2pmMkpIMDEweXRzOC1VQzZvUEtwLQ?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Goldman Sachs Upgrades Micron Technology to Buy from Neutral - Nasdaq",
+            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONHpMX0dZRU1CV295dmZ2SmJjU0t0c2J2SU5MR0VjejNOb3ZQN2Y4TF9tNm5UdjI0b09Jb2JnQm53eDg2QUZlTkNpZGhETWtiM3NpSDZRNUZCblRFU3FFTXhGSlhZdVVvODFnRDB2R1AtX1RVRUxQNWhGS213T2hoRXROeGIyQ0hqSjVhUQ?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Goldman Buys the Micron Dip, Cools on Seagate's Rally - Benzinga",
+            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWDNNQTk2V29OdVhtb3VnZ0dEblYwMVlYSmFHcVdZWjNweGJfWDRhV0ZMb3g2VjNFbGZ4UHR3cWNpTXFmdkJHZ1Nrc3RaamgwZ0JzdmJmNk8teWtBRkhFN2J5MXVsTk5lTDFKMUtjWGxvNmw4U005QmhlWEJsOHhSRmFmdl9FeHVaall5NUxQTzZDeERkWFo3VEtVeHN2RlQwMzdyQnduYw?oc=5",
+            "provider": "Google News"
+          }
+        ]
+      }
+    ]
+  },
   "2026-12-03": {
     "date": "2026-12-03",
     "lastUpdated": "09:23 PM KST",
