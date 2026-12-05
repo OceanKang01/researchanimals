@@ -21,6 +21,108 @@
       "earningsDate": "2026-12-17 AMC (마감 후)"
     }
   ],
+  "2026-12-05": {
+    "date": "2026-12-05",
+    "lastUpdated": "03:27 AM KST",
+    "summaries": [
+      {
+        "ticker": "LITE",
+        "name": "Lumentum Holdings Inc.",
+        "price": 577.87,
+        "changePercent": -5.68,
+        "summary": "[AI 요약 대기 중 - 아래 원문 데이터 포함]\n\n- Lumentum Holdings Inc. (LITE) is Officially the #29 Stock Among Hedge Funds - Yahoo Finance: Lumentum Holdings Inc. (LITE) is Officially the #29 Stock Among Hedge Funds Yahoo Finance...\n- Lumentum Holdings retreats 8% as technology shares slide across the sector (LITE:NASDAQ) - Seeking Alpha: Lumentum Holdings retreats 8% as technology shares slide across the sector (LITE:NASDAQ) Seeking Alpha...\n- Lumentum (LITE) Down 14.7% Since Last Earnings Report: Can It Rebound? - Nasdaq: Lumentum (LITE) Down 14.7% Since Last Earnings Report: Can It Rebound? Nasdaq...",
+        "sources": [
+          {
+            "title": "Lumentum Holdings Inc. (LITE) is Officially the #29 Stock Among Hedge Funds - Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZFJVTnpkQlJaZUs3TEhIZDVWcVdxNUprZTB3WmJXUGZTWmpONFNKZC1kNVgtdmVfdXFVVkJsVTdpaWRDZzM0MWpNajV3dTVJYmpsaG5aRlZHLURHRmsyR3pYN1lEYWlJTGw5cVRrWUVSc2RSTmExYW5NYmF1ZGN6azNtenV3bXU3dzJhbkFiS19MNmJhZFJVODV3a0I2dUJ2NXRSMg?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Lumentum Holdings retreats 8% as technology shares slide across the sector (LITE:NASDAQ) - Seeking Alpha",
+            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNkE2RWl4R2ZJLVJ1aURyV1RDU0xNRTF1WTJwdFUyeTdGZTBxdFlseFZRcElrMU90SXZ0OWNJeGJvUlZ6OHM3cFRmaDZPRUh4LVBJU2VidkRyWjBQR25oeVNwSDhSQ2daS21WcW04TlBFd1VxSlNJcUxqa1VUcVY2QzNBclFWMnF5ZWVBVFlWc1VyMFVZZUhQajhIYjUzWjhhZE4tV3JkODhmZ1d3NXE3VkprS0dWNHdPZC04?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Lumentum (LITE) Down 14.7% Since Last Earnings Report: Can It Rebound? - Nasdaq",
+            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQW9hbjZyUmdKWm1KbE5HV2x1OGo2VWYxaGVRN1FKbm95anp5eG9Jak12Y2JudWQxY1lZWHJDOUdUOVcybFF4a19uTHo3ZF96eGtzc0JwMExhYmhLTEM3RjlwYVM4SEhOUk1Tb1BHSkU1ajRDMUptTzJEcFlHUmZsc3draXRIdFpUN1dVTmEyVXhnNEJ6?oc=5",
+            "provider": "Google News"
+          }
+        ]
+      },
+      {
+        "ticker": "INTC",
+        "name": "Intel Corporation",
+        "price": 58.51,
+        "changePercent": -7.22,
+        "summary": "[AI 요약 대기 중 - 아래 원문 데이터 포함]\n\n- Why Intel (INTC) Dipped More Than Broader Market Today - Yahoo Finance: Why Intel (INTC) Dipped More Than Broader Market Today Yahoo Finance...\n- Intel Corporation (INTC) is Officially the #7 Stock Among Hedge Funds - Yahoo Finance: Intel Corporation (INTC) is Officially the #7 Stock Among Hedge Funds Yahoo Finance...\n- Intel (NASDAQ: INTC) stock falls 6% as OpenAI revenue concerns hit semiconductor shares - Beinsure: Intel (NASDAQ: INTC) stock falls 6% as OpenAI revenue concerns hit semiconductor shares Beinsure...",
+        "sources": [
+          {
+            "title": "Why Intel (INTC) Dipped More Than Broader Market Today - Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbzlyTFZxb0t0Y0lnWG9lMmFTdDVORHp1dlk3ZEVLWkVVNHhfeDRIRVFUQUhOamFrTTJRbGNxVjd2NmJOeUg2TWdNZ05tT3Ezd2lYRXAxN2dqb1JReElGRHZpTmRPdUVrNkhBblFiaDNOZ2ltbnlGYjF0elpRMjNlQ2pzME8yVVFLbzZpeGxhNUJyMWRUNGc?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Intel Corporation (INTC) is Officially the #7 Stock Among Hedge Funds - Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSFBBcGJJektMYkZZNmZva1p4R19ILVlGZTVkdXd4N3J5UnZCV1hkdGJSUl9JRTl0SEZBMWJNSXEwandFM2pVZl94OWxheFNMVUdqazBEdndKZWRBVjVyc0RGMTRMSERKYkZBUWtzeFhER2txeVVoSU5DRFU0OHd0WnFLZ1NSYXZGMHJzNUd4SklWUXphTmpkOUhlbGU0bWJQOXc?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Intel (NASDAQ: INTC) stock falls 6% as OpenAI revenue concerns hit semiconductor shares - Beinsure",
+            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ1V6TkJSWW1JLTlzQ29JQVJKeU1QM3AyV2s5SVFQRnlvZ0gtU3M0SDI0aF9TX0wtX2Y2eXR2THV1MFNPOWhPTHFFRU80WVp1MFppMUd3cWxqOVZ3SlRtTjZMeUNtQnU1ckphTFE4VFYtUUNKSWhzb280NEVJWFhBbzg3NkxRbnRTT0l0ZWFuTXpLdDFHc3FZSy1XeVA?oc=5",
+            "provider": "Google News"
+          }
+        ]
+      },
+      {
+        "ticker": "AMD",
+        "name": "Advanced Micro Devices, Inc.",
+        "price": 451.14,
+        "changePercent": -8.01,
+        "summary": "[AI 요약 대기 중 - 아래 원문 데이터 포함]\n\n- AMD Sinks 9% as OpenAI Revenue Slowdown Report Revives AI Spending Fears - Yahoo Finance: AMD Sinks 9% as OpenAI Revenue Slowdown Report Revives AI Spending Fears Yahoo Finance...\n- AMD (AMD) Stock Could Trade Below Fair Value As Its 292% Run Continues - Yahoo Finance: AMD (AMD) Stock Could Trade Below Fair Value As Its 292% Run Continues Yahoo Finance Prediction: AMD Stock Will Trade at This Price by the End of 2027 The Motley Fool AMD Has Been Dead Money For Long ...\n- AMD Stock Sinks as OpenAI Misses Q4 Targets - Benzinga: AMD Stock Sinks as OpenAI Misses Q4 Targets Benzinga...",
+        "sources": [
+          {
+            "title": "AMD Sinks 9% as OpenAI Revenue Slowdown Report Revives AI Spending Fears - Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNLTRFU1hUc0NYWDM4dEtiT3psY3JpbG14b1VTRHZtb3RNNWFZdWo4bEYySU94eFVqdUtOa2NWTUNqVmg1Si14elN4Z1Q3Ti1lZF9HSDhHR254QTNSakNfdDUweC0wWGFhUF8xOUpXdmVjTjNraFVyV0FXRmZRak5jYmd5Q1FIXzgwSnpCZ2xZUzlWaGd5WXc?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "AMD (AMD) Stock Could Trade Below Fair Value As Its 292% Run Continues - Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOU1ZYVWNhR1VrUGJpNFpMSVJaWkFaR0RfTkctRHR3TnczclVnNXE2UzRpb01ZZ2JSQUFOUXFCUmMtSk4wdnhranV2d0VldFFJU08wU0J3R1BMaS1mN2dkS1N2TEl4S012UlFOUnJzWFBOYXp1WGNHc1oyR1VrUGVuRndQYzUxX3YtSTBmNTlIS1UxVDJL?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "AMD Stock Sinks as OpenAI Misses Q4 Targets - Benzinga",
+            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYUstWHNWUGJvSUdLU3puc0RxTlF2Z0ZKcnBRbW1fZDFZQlRGTkNOV2dBZnhNNTdxUkMwSXg0N2VtcEg0Z1g2eTdJaV9PSk05SG1wUGlobzdsVVg0NmxqelNOLU16aWJiQl94MFJZZlNBV2xXNjJXb2RSN2RkTTZGN1RHNTVnODEwUW40SzJTbE1HSEVhUHNkaXphQ2lyUzZFQXo3Ti1fYw?oc=5",
+            "provider": "Google News"
+          }
+        ]
+      },
+      {
+        "ticker": "MU",
+        "name": "Micron Technology, Inc.",
+        "price": 727.08,
+        "changePercent": -4.47,
+        "summary": "[AI 요약 대기 중 - 아래 원문 데이터 포함]\n\n- Here is What to Know Beyond Why Micron Technology, Inc. (MU) is a Trending Stock - Yahoo Finance: Here is What to Know Beyond Why Micron Technology, Inc. (MU) is a Trending Stock Yahoo Finance...\n- Micron Stock Falls Premarket - Micron Technology (NASDAQ:MU) - Benzinga: Micron Stock Falls Premarket - Micron Technology (NASDAQ:MU) Benzinga...\n- Goldman Sachs Upgrades Micron Technology to Buy from Neutral - Nasdaq: Goldman Sachs Upgrades Micron Technology to Buy from Neutral Nasdaq...",
+        "sources": [
+          {
+            "title": "Here is What to Know Beyond Why Micron Technology, Inc. (MU) is a Trending Stock - Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWVRubGx0aEhXdjl5X3ZfanR6WFYxd3JzTjI2T0JKbmFrT1N4S2FqYnBabWN1LS1fVXExU2Q1TFlmaE9zcjJiOHlYRWFLV2VaN0F6WFloQkEwcTNDOVp3aFU1SVhLYi15SkwtdW03eF9xajJyQzJZS2FPY0h4VEJaQnoxMEdrWUxrVi1oWF9mRDI0ck1HbHJTckwzSGRWem8?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Micron Stock Falls Premarket - Micron Technology (NASDAQ:MU) - Benzinga",
+            "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWFZ5UkMzV3NDNXIzLWczTWtUMlk3NXNvTG00VGxWNjFIZ0t2THROUEJ1dHo1NEc4bE9DTmUwWnpHdEx6Z2tqY2VtaTJjRGxOMURTVzRITFNoS2NNN2ZJb2dpR21JRjNSajJCWXFnSGN0WmtpR0JpME1qcnh1bDcxUDBxS2xQNUNYNUM3SFNndmpyMWY2eEtJb0Q0MTB1dlUyc3hB?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Goldman Sachs Upgrades Micron Technology to Buy from Neutral - Nasdaq",
+            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONHpMX0dZRU1CV295dmZ2SmJjU0t0c2J2SU5MR0VjejNOb3ZQN2Y4TF9tNm5UdjI0b09Jb2JnQm53eDg2QUZlTkNpZGhETWtiM3NpSDZRNUZCblRFU3FFTXhGSlhZdVVvODFnRDB2R1AtX1RVRUxQNWhGS213T2hoRXROeGIyQ0hqSjVhUQ?oc=5",
+            "provider": "Google News"
+          }
+        ]
+      }
+    ]
+  },
   "2026-12-04": {
     "date": "2026-12-04",
     "lastUpdated": "10:57 AM KST",
