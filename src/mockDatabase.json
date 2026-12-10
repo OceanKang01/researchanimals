@@ -21,6 +21,108 @@
       "earningsDate": "2026-12-17 AMC (마감 후)"
     }
   ],
+  "2026-12-10": {
+    "date": "2026-12-10",
+    "lastUpdated": "10:14 AM KST",
+    "summaries": [
+      {
+        "ticker": "LITE",
+        "name": "Lumentum Holdings Inc.",
+        "price": 582.62,
+        "changePercent": 4.56,
+        "summary": "[AI 요약 대기 중 - 아래 원문 데이터 포함]\n\n- Lumentum Holdings Inc. Common Stock (LITE) Stock Price and Data - Business Insider: Lumentum Holdings Inc. Common Stock (LITE) Stock Price and Data Business Insider...\n- Lumentum (LITE) Reports Rapid Sales Growth as Marvell Agrees to Buy It - Yahoo Finance: Lumentum (LITE) Reports Rapid Sales Growth as Marvell Agrees to Buy It Yahoo Finance...\n- Your Guide To Navigating The Lumentum - Marvell Merger Arbitrage (NASDAQ:LITE) - Seeking Alpha: Your Guide To Navigating The Lumentum - Marvell Merger Arbitrage (NASDAQ:LITE) Seeking Alpha...",
+        "sources": [
+          {
+            "title": "Lumentum Holdings Inc. Common Stock (LITE) Stock Price and Data - Business Insider",
+            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5FOGNRUE5wLUg2ZFpRQ3VUQlpzV0VhUUJkeXRJdnVjN2pFY09lb2dlZnFKN3dmLUx5VkdxYVJtS0x1dWxpR2RBSmxkWGxzQTJrU3pvWVlRczN4a25Xb01lUmkxRXNHUTV4?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Lumentum (LITE) Reports Rapid Sales Growth as Marvell Agrees to Buy It - Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNWE1YUhzRkpma2pSd0V1ZDlPUzZjSExzTzlwQnBKck1pNF9aSlRlUUxRa0RxQnlsMFAxVjZjZDQ2RWI2Q3lHMTNlNmVNUGxSN18wMi0xRTNkSXlTLXZHZGlaWWlJWURUbElHY0ZaM3lFMTRNQ1dwNWd6ZVEyRUpQQVlwLVNoZEZnbHlkR2dfTVhTSWI2MEpxa1lwdmpCRm8?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Your Guide To Navigating The Lumentum - Marvell Merger Arbitrage (NASDAQ:LITE) - Seeking Alpha",
+            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQVpjOWdQaWY5aXpFY0tUanhCWEJNaWpXdThsSHVUUVpqZ241bFdtNDU2ajhuam1uWmpXanFWcDF1VFBKQTFLcWhMV2RtUWZnYnp0SFN6WUp6ME0wVm5WNmdielEwUlJHdC0tWkEwcTV1cHVDWVE1bngxR01iNjBhVmJfbVlTeEJWZTZuQ0ZYYmIyMU1DclRJTngyd05ITlRZN1lUQmNR?oc=5",
+            "provider": "Google News"
+          }
+        ]
+      },
+      {
+        "ticker": "INTC",
+        "name": "Intel Corporation",
+        "price": 57.55,
+        "changePercent": 3.97,
+        "summary": "[AI 요약 대기 중 - 아래 원문 데이터 포함]\n\n- Intel Stock Falls 44% in Three Months: Should You Buy in the Dip? - Nasdaq: Intel Stock Falls 44% in Three Months: Should You Buy in the Dip? Nasdaq...\n- Intel Corporation (INTC) is Officially the #7 Stock Among Hedge Funds - Yahoo Finance: Intel Corporation (INTC) is Officially the #7 Stock Among Hedge Funds Yahoo Finance...\n- Intel's new AI card is designed for existing data centers, without special racks or cooling. - StockTitan: Intel's new AI card is designed for existing data centers, without special racks or cooling. StockTitan...",
+        "sources": [
+          {
+            "title": "Intel Stock Falls 44% in Three Months: Should You Buy in the Dip? - Nasdaq",
+            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZGZhVmY2ejhCMFZXQjZYYUcyc3lCS2ZKUXFPMXk2emJVTlRrLUZRamp3NV9idElYdEV6YXRGWFlBWVhKNW94VmtQSFVnZk5IUXB5NVpMYU9hVWdmUUJQR09zTXd1VVBHOWNyeEktbktVQkZFNHVRYWVvQ243QVhZdGhjWkJITGVWMmFsTA?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Intel Corporation (INTC) is Officially the #7 Stock Among Hedge Funds - Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSFBBcGJJektMYkZZNmZva1p4R19ILVlGZTVkdXd4N3J5UnZCV1hkdGJSUl9JRTl0SEZBMWJNSXEwandFM2pVZl94OWxheFNMVUdqazBEdndKZWRBVjVyc0RGMTRMSERKYkZBUWtzeFhER2txeVVoSU5DRFU0OHd0WnFLZ1NSYXZGMHJzNUd4SklWUXphTmpkOUhlbGU0bWJQOXc?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Intel's new AI card is designed for existing data centers, without special racks or cooling. - StockTitan",
+            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZlo2djRsQ09NcURJZXhhekZick5UejI3YUZLLW95a0dsLUtwVlJVWTFOeldZWVJIWmZvUkhJVXE3dGlmams3MXdlZGNJdG9FSTRvXzh1STFKc3RUMlFLS1FFbVptTk1ZbGxMS095bTFyRVlWbU9BSzNsd2RNSXg5eTR6YTZ5YjRQN2tNVUZ3NXVsNUotajJYSE1iUVppb051TlFqRmcxTmR0aVFoUURfdg?oc=5",
+            "provider": "Google News"
+          }
+        ]
+      },
+      {
+        "ticker": "AMD",
+        "name": "Advanced Micro Devices, Inc.",
+        "price": 437.85,
+        "changePercent": 4.51,
+        "summary": "[AI 요약 대기 중 - 아래 원문 데이터 포함]\n\n- Why Is AMD Stock Falling Wednesday? - Benzinga: Why Is AMD Stock Falling Wednesday? Benzinga AMD Is Down 32% From Its Record: Where Is the AI Chip Stock Headed in 2027? Yahoo Finance AMD: The Best May Still Be Ahead Seeking Alpha...\n- Cathie Wood Just Bought $11 Million of Advanced Micro Devices Across 3 ARK Funds - TIKR.com: Cathie Wood Just Bought $11 Million of Advanced Micro Devices Across 3 ARK Funds TIKR.com...\n- AMD is under scrutiny over China, but analysts say it’s not another Nvidia - CNBC: AMD is under scrutiny over China, but analysts say it’s not another Nvidia CNBC...",
+        "sources": [
+          {
+            "title": "Why Is AMD Stock Falling Wednesday? - Benzinga",
+            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcnV1QVViNTZjQWwta3JBQjVQaFRmVkk1cHlaT2drVmlPN244bEJQNFp1U3lBRlp6cmpSczZxYTlDT3BySG9TSUctdWM5NGdnUExDdkFwaXdVd3Z0bXdqTnFHVUtXM0JZSE80ZWEtc2RlQzNwLW5lQUJDWGZ3aG83TDVabms4WF9fRmJNNDBuNXQyQmM?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Cathie Wood Just Bought $11 Million of Advanced Micro Devices Across 3 ARK Funds - TIKR.com",
+            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZ1RVeEdOWVM2d2x2bnVrNXlsTXdXVndKRXFEQzhzeVgtSzM0X1c4YVlYYlExOVNOekxvWmhpNmk0c3BQUjlNS1E3c1cxTEVrb01Pd0lldnhwWENmYXBncEMzTjVTMVI0VGdJZHVpRm1BcS1EUEE3SGVaaHBwQ0lSOXI5V0RBaDZ0VmJQX3ZGeGFmcnVSbFV0T2NCcHd5dU5EX3Q0ZFVXcE0?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "AMD is under scrutiny over China, but analysts say it’s not another Nvidia - CNBC",
+            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE00TnFLRlh4ZnY5c2o2VFBiNzgyeFRSMmk2ckNENUgwdzA2YnN4RWlpTC1aS0UycFF1X2JmYXJsc245MjVnSTA2VFVSQ2RHdnc3MW9uUFY1NkxaSjk2MEE1WF9nbWlmbGxKV3A4RTdhV0JhMkY5clNIcdIBfkFVX3lxTE53UG5VUnktMjB4dDhuaUQ3VUozMXRpVFNOcl9Ram9ZNDRNUkJyN3p0Y3hDNmwxU0duSEZxVmZtYnVpQ184ejhBMTc0UkFYTThnUXB6NEhBb2owaWk5VG12RTN6TERLdkJTWC1mbmxzMmNHWG4wbjlSN0dyQ25qUQ?oc=5",
+            "provider": "Google News"
+          }
+        ]
+      },
+      {
+        "ticker": "MU",
+        "name": "Micron Technology, Inc.",
+        "price": 739.08,
+        "changePercent": 11.11,
+        "summary": "[AI 요약 대기 중 - 아래 원문 데이터 포함]\n\n- Micron Technology (MU) Soars Ahead of This Multi-Billion-Dollar Move - Yahoo Finance: Micron Technology (MU) Soars Ahead of This Multi-Billion-Dollar Move Yahoo Finance...\n- Micron Technology (NASDAQ:MU) Clears All Eight Growth and Fundamental Criteria - ChartMill: Micron Technology (NASDAQ:MU) Clears All Eight Growth and Fundamental Criteria ChartMill...\n- Wall Street Analysts Cut Micron Stock Price Target for 2027 by Over 33% - TradingView: Wall Street Analysts Cut Micron Stock Price Target for 2027 by Over 33% TradingView...",
+        "sources": [
+          {
+            "title": "Micron Technology (MU) Soars Ahead of This Multi-Billion-Dollar Move - Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMnA4WVJPcmFIdjl2dW1wMjE5TnRmdUg2NnAyYmVjYjdUV1k0YzBVbVhTR3lwVVEwWVlyc3lka29pa2JORW9NVTlQbjNrc2s1aHdxVFZGcHNBSjlPckVDS0pCMHpRZXZZZ25taVRRMTdnWGxubHROS0N1YmVMVEt4RkNlOWo4Rkg2ZGtnTDk2V0NtNGhlU2JncWkyZThudw?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Micron Technology (NASDAQ:MU) Clears All Eight Growth and Fundamental Criteria - ChartMill",
+            "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcVgtcm5uakZlWURYWm1aazhibFBGOFZ3eFNxcndrelcwaE1EYXhESzM2QUZUVHppQTh2Tks5UVJVSV9GZy1HUUN4MW1DcllFbzFDdlA4RlFiWkVXWEc4Y1VLdXpmeVZvdXhFbllvbEhOc2FnME4zX2FnZldiNzlEbGJ5ejNmOE1LTk16V3BqTHRvV1I0ZXg0RWJzSDBqZUN2V2dCSzZVVzZKamxPaE5pd3F4ZVlmZHdXYTlDOUh3NzlXUXM?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Wall Street Analysts Cut Micron Stock Price Target for 2027 by Over 33% - TradingView",
+            "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOby1VQjZkT3ZpMmpVM3dpUUpIZmR2T1RrTnhrR25oaGZFMk0tZWY1Wm5LU1IxSzdnek9SamNKM0taOXE3TTVJRkJMNjlVRzFELWZoSEN3ODJ4alZqVXBoaFdyaDNCYl9SM1Q4TFdtbk5KZkJqV0ZyakFKUVZQeVZxR0dEN1VqS2IxZFNFdTdzc1VVZXliZWQxSVcwM1RCaHBlTHhCdWE0VjREcGVKMmNEWlBPaXl6ZlJyeHRhQi1iRzFYV1hrcWc2Qnh3?oc=5",
+            "provider": "Google News"
+          }
+        ]
+      }
+    ]
+  },
   "2026-12-09": {
     "date": "2026-12-09",
     "lastUpdated": "06:31 AM KST",
