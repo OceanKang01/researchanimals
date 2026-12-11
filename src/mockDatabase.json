@@ -21,6 +21,108 @@
       "earningsDate": "2026-12-17 AMC (마감 후)"
     }
   ],
+  "2026-12-11": {
+    "date": "2026-12-11",
+    "lastUpdated": "11:27 AM KST",
+    "summaries": [
+      {
+        "ticker": "LITE",
+        "name": "Lumentum Holdings Inc.",
+        "price": 552.6,
+        "changePercent": -5.15,
+        "summary": "[AI 요약 대기 중 - 아래 원문 데이터 포함]\n\n- LITE - Lumentum Holdings Inc Volatility & Greeks - Finviz: LITE - Lumentum Holdings Inc Volatility & Greeks Finviz...\n- Lumentum Holdings Inc. Common Stock (LITE) Stock Price and Data - Business Insider: Lumentum Holdings Inc. Common Stock (LITE) Stock Price and Data Business Insider...\n- Lumentum Holdings Inc. (LITE) is Officially the #29 Stock Among Hedge Funds - Yahoo Finance: Lumentum Holdings Inc. (LITE) is Officially the #29 Stock Among Hedge Funds Yahoo Finance...",
+        "sources": [
+          {
+            "title": "LITE - Lumentum Holdings Inc Volatility & Greeks - Finviz",
+            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBqYjFNZzh2YUNCOXdrMjIyUnhpZmZpZk9IZFNSczBfMy00MFY5MU5hUEw1ZGpEd01ZYnNqcEVBTVBzclRVVmNRR2lGbDF1VWVpNjZHbk5VMHEtemdlbjJMQ01STzREb2VZd0tyYVBlWVJiQU5QNnRYYw?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Lumentum Holdings Inc. Common Stock (LITE) Stock Price and Data - Business Insider",
+            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcm5MM2xyWGJaRnlOaFhJc3VMLUM2UTA2bm94UUFGSnk5NGlYSWVfV1N0VmpleHY0V3I5clR6M2xYSGc0d3NKV1FJVkpfWkxqbEFidGE0WEs0eXBpRGk4aWJaeXV1WUZESTlLN05CUnVyaGdVaGhvaDVrTXhlNkQ2eVRPMEJPRXBQRjZFTmo3blZhc3dmOWhxWG53?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Lumentum Holdings Inc. (LITE) is Officially the #29 Stock Among Hedge Funds - Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZFJVTnpkQlJaZUs3TEhIZDVWcVdxNUprZTB3WmJXUGZTWmpONFNKZC1kNVgtdmVfdXFVVkJsVTdpaWRDZzM0MWpNajV3dTVJYmpsaG5aRlZHLURHRmsyR3pYN1lEYWlJTGw5cVRrWUVSc2RSTmExYW5NYmF1ZGN6azNtenV3bXU3dzJhbkFiS19MNmJhZFJVODV3a0I2dUJ2NXRSMg?oc=5",
+            "provider": "Google News"
+          }
+        ]
+      },
+      {
+        "ticker": "INTC",
+        "name": "Intel Corporation",
+        "price": 53.28,
+        "changePercent": -7.42,
+        "summary": "[AI 요약 대기 중 - 아래 원문 데이터 포함]\n\n- Here's Why Intel (INTC) Fell More Than Broader Market - Yahoo Finance: Here's Why Intel (INTC) Fell More Than Broader Market Yahoo Finance...\n- Intel Stock Falls 44% in Three Months: Should You Buy in the Dip? - Nasdaq: Intel Stock Falls 44% in Three Months: Should You Buy in the Dip? Nasdaq...\n- Intel Has Not Yet Turned The Corner - Seeking Alpha: Intel Has Not Yet Turned The Corner Seeking Alpha...",
+        "sources": [
+          {
+            "title": "Here's Why Intel (INTC) Fell More Than Broader Market - Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaE1YdkFXdUhxeGZjbFBZZ2lBamhEZ2NRbTZXNXFUd1RXRVJMczBzbVM1NFVYNm9JMTk3MUNKekltSWZVUkg1LXVTaXVmeFpHY29OVDlHZU5WWWJDNjZuMkhqNHVUODRoR2J2MFhMbjlRQ191d0MtT1lpUW5DMjE4YkljRFhGcXc1OEp2aGx0REZSMHZB?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Intel Stock Falls 44% in Three Months: Should You Buy in the Dip? - Nasdaq",
+            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZGZhVmY2ejhCMFZXQjZYYUcyc3lCS2ZKUXFPMXk2emJVTlRrLUZRamp3NV9idElYdEV6YXRGWFlBWVhKNW94VmtQSFVnZk5IUXB5NVpMYU9hVWdmUUJQR09zTXd1VVBHOWNyeEktbktVQkZFNHVRYWVvQ243QVhZdGhjWkJITGVWMmFsTA?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Intel Has Not Yet Turned The Corner - Seeking Alpha",
+            "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORGpZbWd1UFBENmdLOVF2S0VOYmhLS2N6dFl2dWw4Vjdid1lPVmhQdE5ld1dMLUZuMHEtZUUyZS01SmJUUkR3RFpDdEY0c1BBTlZNanZfN2U5bk9OVGZPb3VNc2RXRG14aHpueDdlMlUxeU1zbjgzVjY4WTE2SDJsSzRB?oc=5",
+            "provider": "Google News"
+          }
+        ]
+      },
+      {
+        "ticker": "AMD",
+        "name": "Advanced Micro Devices, Inc.",
+        "price": 407.45,
+        "changePercent": -6.94,
+        "summary": "[AI 요약 대기 중 - 아래 원문 데이터 포함]\n\n- AMD Stock Is Falling Thursday: What's Going On? - Benzinga: AMD Stock Is Falling Thursday: What's Going On? Benzinga Advanced Micro Devices (AMD) Suffers a Larger Drop Than the General Market: Key Insights Yahoo Finance AMD Is Down 32% From Its Record: Where I...\n- US Stocks Fall as Tech Selloff Spreads Across the Market - Morningstar: US Stocks Fall as Tech Selloff Spreads Across the Market Morningstar...\n- AMD Sinks 7% on AI Financing Fears After Nscale Pauses Anthropic’s $45 Billion Data Center - TIKR.com: AMD Sinks 7% on AI Financing Fears After Nscale Pauses Anthropic’s $45 Billion Data Center TIKR.com...",
+        "sources": [
+          {
+            "title": "AMD Stock Is Falling Thursday: What's Going On? - Benzinga",
+            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTWhGZFdsd2dDdHpQVzBhY0szdHBpMHBnRjdmRlVVRFdDN0RKc1lvY3JwQ2hwd2h6WXJWNEotangwakdtbDJLam5wRVB4eGgzMldUanV0eUlEU1NKQ1ZzUkVhZHp2LUN4UkdNclFIV1hVVlJyVU5xYjBjbnNNa1pVelltb1hUN01FYzVlMXdMV2Y3dV9NNGxqaXhOa0dCQQ?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "US Stocks Fall as Tech Selloff Spreads Across the Market - Morningstar",
+            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdkZvTFhaZ1VkbWV3TW5PRnNlOGxKU19BbEF4d0JrTk9YeFBvX1JHekZFU01TSDFMN2NxT1V1bXRCMng5MklsYjRZUUlZTUM4U3Blc1lTV1cwWVNib1dGcktWcDVHYjlqOXN2MzNfSjBieEwtZDZZSlZYTkItN2w1SjhTQm91Qm93ZG1TM0Jn?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "AMD Sinks 7% on AI Financing Fears After Nscale Pauses Anthropic’s $45 Billion Data Center - TIKR.com",
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQREFja3k3Q2pRYkVQT2lpNzQ3VEtfdnpUektFcVo1ZjhyQnljUm5MT0dpUy0ybUFEZzJ1c2JUYVdCZGFsZ1lqaTkySlhqYmF4YVYxc2t5V29FcW54WHlaZnA1MGV5WDZ6a1MxVEtKM2d1eENTOUo3c2h5UW1rdU5WWWhrMU9ROVNrMG8wY0NPOGJDdk5aRGliR1hEb1Y5eVN0Q0FYTVVIdFlLSUZlUzZjeXMwWQ?oc=5",
+            "provider": "Google News"
+          }
+        ]
+      },
+      {
+        "ticker": "MU",
+        "name": "Micron Technology, Inc.",
+        "price": 709.77,
+        "changePercent": -3.97,
+        "summary": "[AI 요약 대기 중 - 아래 원문 데이터 포함]\n\n- Micron Technology (MU) Soars Ahead of This Multi-Billion-Dollar Move - Yahoo Finance: Micron Technology (MU) Soars Ahead of This Multi-Billion-Dollar Move Yahoo Finance...\n- Micron: It's Finally Payback Time (NASDAQ:MU) - Seeking Alpha: Micron: It's Finally Payback Time (NASDAQ:MU) Seeking Alpha...\n- Micron Technology (NASDAQ:MU) Clears All Eight Growth and Fundamental Criteria - ChartMill: Micron Technology (NASDAQ:MU) Clears All Eight Growth and Fundamental Criteria ChartMill...",
+        "sources": [
+          {
+            "title": "Micron Technology (MU) Soars Ahead of This Multi-Billion-Dollar Move - Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMnA4WVJPcmFIdjl2dW1wMjE5TnRmdUg2NnAyYmVjYjdUV1k0YzBVbVhTR3lwVVEwWVlyc3lka29pa2JORW9NVTlQbjNrc2s1aHdxVFZGcHNBSjlPckVDS0pCMHpRZXZZZ25taVRRMTdnWGxubHROS0N1YmVMVEt4RkNlOWo4Rkg2ZGtnTDk2V0NtNGhlU2JncWkyZThudw?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Micron: It's Finally Payback Time (NASDAQ:MU) - Seeking Alpha",
+            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9lYVI3NU1tTldldkVKQlVFM1BfMXVoa1licHM3cG9pbld5N1UtTGJXNVVvdzFyWVFlemRqNHhOcnh2VzNiOTI1TWZucWpPT3RLQ1p5OTBncXItZEthY3RCaHdhbi12SklQbWN0Yko1UUxNb2d6SVlULXd6X3M?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Micron Technology (NASDAQ:MU) Clears All Eight Growth and Fundamental Criteria - ChartMill",
+            "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcVgtcm5uakZlWURYWm1aazhibFBGOFZ3eFNxcndrelcwaE1EYXhESzM2QUZUVHppQTh2Tks5UVJVSV9GZy1HUUN4MW1DcllFbzFDdlA4RlFiWkVXWEc4Y1VLdXpmeVZvdXhFbllvbEhOc2FnME4zX2FnZldiNzlEbGJ5ejNmOE1LTk16V3BqTHRvV1I0ZXg0RWJzSDBqZUN2V2dCSzZVVzZKamxPaE5pd3F4ZVlmZHdXYTlDOUh3NzlXUXM?oc=5",
+            "provider": "Google News"
+          }
+        ]
+      }
+    ]
+  },
   "2026-12-10": {
     "date": "2026-12-10",
     "lastUpdated": "10:14 AM KST",
