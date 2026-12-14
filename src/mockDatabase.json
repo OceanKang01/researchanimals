@@ -21,6 +21,108 @@
       "earningsDate": "2026-12-17 AMC (마감 후)"
     }
   ],
+  "2026-12-14": {
+    "date": "2026-12-14",
+    "lastUpdated": "09:54 AM KST",
+    "summaries": [
+      {
+        "ticker": "LITE",
+        "name": "Lumentum Holdings Inc.",
+        "price": 574.78,
+        "changePercent": 4.01,
+        "summary": "[AI 요약 대기 중 - 아래 원문 데이터 포함]\n\n- Lumentum Holdings Inc. Common Stock (LITE) Stock Price and Data - Business Insider: Lumentum Holdings Inc. Common Stock (LITE) Stock Price and Data Business Insider...\n- Should You Hold or Fold LITE Stock After a 38% Decline in 6 Months? - TradingView: Should You Hold or Fold LITE Stock After a 38% Decline in 6 Months? TradingView...\n- LITE - Lumentum Holdings Inc Volatility & Greeks - Finviz: LITE - Lumentum Holdings Inc Volatility & Greeks Finviz...",
+        "sources": [
+          {
+            "title": "Lumentum Holdings Inc. Common Stock (LITE) Stock Price and Data - Business Insider",
+            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5FOGNRUE5wLUg2ZFpRQ3VUQlpzV0VhUUJkeXRJdnVjN2pFY09lb2dlZnFKN3dmLUx5VkdxYVJtS0x1dWxpR2RBSmxkWGxzQTJrU3pvWVlRczN4a25Xb01lUmkxRXNHUTV4?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Should You Hold or Fold LITE Stock After a 38% Decline in 6 Months? - TradingView",
+            "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZTl3WEExdnkwS3V1c3hqU1lLMWhqQVRhb3ZLdl9ydmZDcU5KQldPcU9SRXhQcWtGWHpSSDRkcG54Z0paLWNqbVluNmQzM3NIdTdrQVB3bGx0NXM0ZjdPUWdhNmw0ZHZvWFBjY2NKWGhxTjhXWURLdWJTZ2pjZFlhWmxOd2Q1eFhaU3k5TDNQVWdwdVM1TkduSVpLQzQ3WkFHRnh3Snk4X1luVDRsX3c4dm8tcm9YU0dhSXI4TTVn?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "LITE - Lumentum Holdings Inc Volatility & Greeks - Finviz",
+            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBqYjFNZzh2YUNCOXdrMjIyUnhpZmZpZk9IZFNSczBfMy00MFY5MU5hUEw1ZGpEd01ZYnNqcEVBTVBzclRVVmNRR2lGbDF1VWVpNjZHbk5VMHEtemdlbjJMQ01STzREb2VZd0tyYVBlWVJiQU5QNnRYYw?oc=5",
+            "provider": "Google News"
+          }
+        ]
+      },
+      {
+        "ticker": "INTC",
+        "name": "Intel Corporation",
+        "price": 54.65,
+        "changePercent": 2.57,
+        "summary": "[AI 요약 대기 중 - 아래 원문 데이터 포함]\n\n- Intel Corporation (INTC) is Officially the #7 Stock Among Hedge Funds - Yahoo Finance: Intel Corporation (INTC) is Officially the #7 Stock Among Hedge Funds Yahoo Finance...\n- Intel Corporation (INTC) Securities Fraud Class Action Lawsuit Fi - The National Law Review: Intel Corporation (INTC) Securities Fraud Class Action Lawsuit Fi The National Law Review...\n- Here's Why Intel (INTC) Fell More Than Broader Market - Yahoo Finance: Here's Why Intel (INTC) Fell More Than Broader Market Yahoo Finance...",
+        "sources": [
+          {
+            "title": "Intel Corporation (INTC) is Officially the #7 Stock Among Hedge Funds - Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSFBBcGJJektMYkZZNmZva1p4R19ILVlGZTVkdXd4N3J5UnZCV1hkdGJSUl9JRTl0SEZBMWJNSXEwandFM2pVZl94OWxheFNMVUdqazBEdndKZWRBVjVyc0RGMTRMSERKYkZBUWtzeFhER2txeVVoSU5DRFU0OHd0WnFLZ1NSYXZGMHJzNUd4SklWUXphTmpkOUhlbGU0bWJQOXc?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Intel Corporation (INTC) Securities Fraud Class Action Lawsuit Fi - The National Law Review",
+            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdEc4Rkl5ek5UMXU1VENNcTdVVEk3UU9OZTQwZkdoZjRSRk8xRzlRMkYyY2hXeFkwVEZPeXFmTkg4U25ZbkE1M2xzS1VtUW1NbnpUcUdxMDRsbU9MM0Q1UXNSeHg5SllpQWFUR0RKYktibTZkTTVWQkNyWlY4bGpNelNnQ2ROalo4aE5fTkZzYWxvblJpMUFZYmNWR3IzTS1ZUFF2cG5Bel9yMUNpRmN6ZEhiQWY?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Here's Why Intel (INTC) Fell More Than Broader Market - Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaE1YdkFXdUhxeGZjbFBZZ2lBamhEZ2NRbTZXNXFUd1RXRVJMczBzbVM1NFVYNm9JMTk3MUNKekltSWZVUkg1LXVTaXVmeFpHY29OVDlHZU5WWWJDNjZuMkhqNHVUODRoR2J2MFhMbjlRQ191d0MtT1lpUW5DMjE4YkljRFhGcXc1OEp2aGx0REZSMHZB?oc=5",
+            "provider": "Google News"
+          }
+        ]
+      },
+      {
+        "ticker": "AMD",
+        "name": "Advanced Micro Devices, Inc.",
+        "price": 420.28,
+        "changePercent": 3.15,
+        "summary": "[AI 요약 대기 중 - 아래 원문 데이터 포함]\n\n- Why AMD Could Be a Top AI Stock for 2027 - Yahoo Finance: Why AMD Could Be a Top AI Stock for 2027 Yahoo Finance...\n- Prediction: This Artificial Intelligence (AI) Stock Will Beat Nvidia and AMD in 2027 - The Motley Fool: Prediction: This Artificial Intelligence (AI) Stock Will Beat Nvidia and AMD in 2027 The Motley Fool...\n- Advanced Micro Devices, Inc. (NASDAQ:AMD) Stock Has Average Price Target of $637.89 According to Analysts - MarketBeat: Advanced Micro Devices, Inc. (NASDAQ:AMD) Stock Has Average Price Target of $637.89 According to Analysts MarketBeat...",
+        "sources": [
+          {
+            "title": "Why AMD Could Be a Top AI Stock for 2027 - Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQkJnQmo2MHB0QzZSLVdHOEwxT2hMa3VsQUpKQmFINHE5U1pLNWtTZDZZRTJVdzVOR1BNR1pNMVFtNG5tQmZFWjlHYjRQTFVKdmpZTFE4M2dsQXNMZlBfcmpUZ0g5ZHliZ3ZCN3NKV3hadDhpNWZnVlZiN3Brek9XU0t5T1luQlJCcmZUUg?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Prediction: This Artificial Intelligence (AI) Stock Will Beat Nvidia and AMD in 2027 - The Motley Fool",
+            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVWw0QXVrOC1CN0o4U0ZHYlY0YUhlT09OYXRMeUpBTE9XbzlsSDcwZk9HZkhFaUpEeEhwZGN3ekVWdnl5a2JfWFExdDV6ejlOT2t3R0RrMXQtNTl3eGxQaHhmU19kendjVVQzNU1oMFRIX29aWjFyY0RqeGMwX2E0VlpkWXJGa3dORjlLcTVFVzNBNU11TjY0TTdRVmlKSXE3YlYwek9TbFppMk5qc2g5MHYzUGpraXlLRjlOU0dvSWRfdw?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Advanced Micro Devices, Inc. (NASDAQ:AMD) Stock Has Average Price Target of $637.89 According to Analysts - MarketBeat",
+            "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNaFdQSkxnMEVKV3FhTTJrRGJqUTg3WEZhcHl3TDJZSGU0RFFhNnhvZlNnVFBNRzBINHRkbnp6SnhBVW1kUU1lc19yY1NXeXBxUDNmaTZCN2FRZGdyXzVoNTFEUlhHb0NmeXRWM1ZtWlcxd2VLS2swd3lrakxuZVlCdkk4SXFhNWVvcm5kT3BOajVRSEgza3pTY054U0FXUUtSemhJVmRSUWl1MF9NSkRTQjE2VFBycnhrTGR2dXA1SnpvLXNkRXB3QURwRHRlUlRoajFIYngzTkF3ZnFkZWdBUnVsTXdvbG9PdUhhYTZZYUhOdXZ2dXc?oc=5",
+            "provider": "Google News"
+          }
+        ]
+      },
+      {
+        "ticker": "MU",
+        "name": "Micron Technology, Inc.",
+        "price": 756.75,
+        "changePercent": 6.62,
+        "summary": "[AI 요약 대기 중 - 아래 원문 데이터 포함]\n\n- Micron Technology (MU) Soars Ahead of This Multi-Billion-Dollar Move - Yahoo Finance: Micron Technology (MU) Soars Ahead of This Multi-Billion-Dollar Move Yahoo Finance...\n- Micron Stock Has Formed a Rare Bullish Pattern: Will it Surge After Earnings? - Benzinga: Micron Stock Has Formed a Rare Bullish Pattern: Will it Surge After Earnings? Benzinga...\n- Micron Technology climbs 7% as semiconductor stocks move higher (MU:NASDAQ) - Seeking Alpha: Micron Technology climbs 7% as semiconductor stocks move higher (MU:NASDAQ) Seeking Alpha...",
+        "sources": [
+          {
+            "title": "Micron Technology (MU) Soars Ahead of This Multi-Billion-Dollar Move - Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMnA4WVJPcmFIdjl2dW1wMjE5TnRmdUg2NnAyYmVjYjdUV1k0YzBVbVhTR3lwVVEwWVlyc3lka29pa2JORW9NVTlQbjNrc2s1aHdxVFZGcHNBSjlPckVDS0pCMHpRZXZZZ25taVRRMTdnWGxubHROS0N1YmVMVEt4RkNlOWo4Rkg2ZGtnTDk2V0NtNGhlU2JncWkyZThudw?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Micron Stock Has Formed a Rare Bullish Pattern: Will it Surge After Earnings? - Benzinga",
+            "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNWgyR3IzY3RKSk9yVnlYNjVtZGY0Ulc1OXFGYWNxNmlsR05OSjB5UDZWNmFtYmp1MC1xc0ppUXFRbVNVa3pudlRiVWZta3Y1Ykp1YUVRaHdlaDMzUFZFSFdlRjNwVXp3QmJCSU93Vk94U1c3Wk5HUzBMX3hCZEEtRWNhcWJMaXdzM1pPbzkzMzJRU0JNa0I1Vi1kREowNGhmWXFKSjVjYmJVZW53LUdBTXE2a2V5aTlld19zVDRXUWx2NXdGTWhKNEp2WnM?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Micron Technology climbs 7% as semiconductor stocks move higher (MU:NASDAQ) - Seeking Alpha",
+            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcFE4ZkVhSTdyZGtuSFZWMGlRelFwYlJfeVhBelFiYi1LUF9ndUJ0NGtxdmhXOXVac1FXME92X2VVQnJES0pVejNQVHZCTjBkNlUyTjhRNk0zSk9MRWZUWjZvdmR5SHB6Z09TaXVYV0pfbmttNEhVWVhRamtYZjhnUm1DMk5BNC1wQkp0ZjVPdWVCZFpZTXpUZTlaZjdGdk15ZWZJd2I4YXB5QXlH?oc=5",
+            "provider": "Google News"
+          }
+        ]
+      }
+    ]
+  },
   "2026-12-13": {
     "date": "2026-12-13",
     "lastUpdated": "09:29 AM KST",
