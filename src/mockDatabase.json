@@ -21,6 +21,108 @@
       "earningsDate": "2026-12-17 AMC (마감 후)"
     }
   ],
+  "2026-12-18": {
+    "date": "2026-12-18",
+    "lastUpdated": "01:17 AM KST",
+    "summaries": [
+      {
+        "ticker": "LITE",
+        "name": "Lumentum Holdings Inc.",
+        "price": NaN,
+        "changePercent": NaN,
+        "summary": "[AI 요약 대기 중 - 아래 원문 데이터 포함]\n\n- Lumentum Holdings (LITE)'s True Value: Is It Overpriced? An In-Depth Exploration - GuruFocus: Lumentum Holdings (LITE)'s True Value: Is It Overpriced? An In-Depth Exploration GuruFocus...\n- Lumentum Holdings Inc. (LITE) Stock Forecasts - Yahoo Finance: Lumentum Holdings Inc. (LITE) Stock Forecasts Yahoo Finance...\n- Why Lumentum Holdings Stock Rose Today - Moomoo: Why Lumentum Holdings Stock Rose Today Moomoo...",
+        "sources": [
+          {
+            "title": "Lumentum Holdings (LITE)'s True Value: Is It Overpriced? An In-Depth Exploration - GuruFocus",
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVW4yUUs0X28yRGZYTk9RZ0xKa1VLZXdYX2dwXzdQYUp2VzFqeEFDRjFBdHVmUlpOMFhpZ2pwOUw1ZUpXYjMzMjFzNVlVNkNGaklTMW1LQThzNWNWbFIxM2ZWT3NNYTVYd1BNNTY2Uzd1WWY4LXpoTG9OYTdqc25vcndpTXM2MzVGdXZQYnRHQ2x1WnJSRTI2NlJYM2xFSktLSlFOVHk0Zmw3bi1YU205VVZkMA?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Lumentum Holdings Inc. (LITE) Stock Forecasts - Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPejE2LXoydGFVYVhoVWJfZU1Kc0dWbWdGNHBKSGEwT1RlWVZHZWNoQ0hfVC1nU3BVbWhJR3BTUDB4YVBWSEgwNmw1V1JmOUFvUXBENTFFQ2ladEhVZ0NVT2FkNlU2VDVfUjBuaFVJS2c1VDZIM3ZKVnZmQkV6S0R6ZS03YVNrcXRTRmhBbGFtUQ?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Why Lumentum Holdings Stock Rose Today - Moomoo",
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbndaRTVSSG93N1poU1FRa1p2V282Sl83YjZITTZ0OHo2Z1JqWl9PcDhQT3dDTDBHMWMyeFFyWWU3QmVvbExWc0hsNDYzcW13czdldFBjSzJjWC1JWGtRWkdHcFM5c2tDT2xRS1NxLVRJeWNtT0xKbHZ1ZmtCc1M3d0t4SGszRWFCWUE?oc=5",
+            "provider": "Google News"
+          }
+        ]
+      },
+      {
+        "ticker": "INTC",
+        "name": "Intel Corporation",
+        "price": NaN,
+        "changePercent": NaN,
+        "summary": "[AI 요약 대기 중 - 아래 원문 데이터 포함]\n\n- INTC Deadline Alert: SueWallSt Reminds Intel Corporation (INTC) Investors of Securities Class Action Deadline on January 12, 2027 - Morningstar: INTC Deadline Alert: SueWallSt Reminds Intel Corporation (INTC) Investors of Securities Class Action Deadline on January 12, 2027 Morningstar...\n- Intel Corporation (INTC) Options Chain - Yahoo Finance - Yahoo! Finance Canada: Intel Corporation (INTC) Options Chain - Yahoo Finance Yahoo! Finance Canada...\n- Chip Stocks Add $900 Billion in a Day: Nvidia Alone Just Gained an Entire Intel - Benzinga: Chip Stocks Add $900 Billion in a Day: Nvidia Alone Just Gained an Entire Intel Benzinga...",
+        "sources": [
+          {
+            "title": "INTC Deadline Alert: SueWallSt Reminds Intel Corporation (INTC) Investors of Securities Class Action Deadline on January 12, 2027 - Morningstar",
+            "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQYUFGN0RkckxleUxuQmVkQ1E4WFN1aWcxNE5MZS0xQXkyQTlvRVVueGY1d0xzRzFRRmtYQm5JQnF2TEtPc0ladnJ6ZlV2SGF3UUdpSUR0Uk9BcmVxalk4dUVpMDdJQ3FET1Z6QWRNMloyR0Y5MEpXTFk2a0lKc1ZuLTkxNmNGUkdvdEVoRXE0YUlGejdDNUk0b0N1MXptTk9tdDE0ZnVmSXhub0h0a3ZHeE91bktDUVc1dmhrTHlQdTFNYXFNV3MybFgzdVYzR2ZMUlItWmpJbDB1ZG0xRUFiOG1jQW1NWWtIX2FKY1BlNVIxV1VnOWdDTGo0anBldnBKdmpBUTFNS3FwbE9PLW9kQktXS3A?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Intel Corporation (INTC) Options Chain - Yahoo Finance - Yahoo! Finance Canada",
+            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSVZKR2hvUVd4bmpnTEgwcTZhZ2NHZDQxQjFWOHo0cmFVWTNlemVlV2dudm5FQXE3ei0yN2d0Zmxmdmk2enVDN0d2dHN4YnhBeElhSncwYXcyeUdYN29kUi1GYmQ4WEc2Mkg0TUN0dVRNbTEyMHRvUlY4ekpROGUwV3RsQnk1SFhuakVncEhjdUZEdw?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Chip Stocks Add $900 Billion in a Day: Nvidia Alone Just Gained an Entire Intel - Benzinga",
+            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNS3ZuWkdqbWdDZkdoVUNYNE1xYmpEbml4TjNqU0RnTmpFOVZCTzFtNEFiWDlzSGVnbmhtN19OSWNVZm11RlZSOFJlZkxyWENpSm5aVzBLSU9HMVlacy12czVvUURlX01zcFQ2S0N0cG5oUEFJeGVMNUEzTnBGNHRmWnFXczQxY2JRRDN3TTFzZ2x5ZU9hdVBuaTA5YW90LWQyNlZLVFZZUkZkRHhs?oc=5",
+            "provider": "Google News"
+          }
+        ]
+      },
+      {
+        "ticker": "AMD",
+        "name": "Advanced Micro Devices, Inc.",
+        "price": NaN,
+        "changePercent": NaN,
+        "summary": "[AI 요약 대기 중 - 아래 원문 데이터 포함]\n\n- AMD Stock Is Gaining Thursday: What's Going On? - Benzinga: AMD Stock Is Gaining Thursday: What's Going On? Benzinga Advanced Micro Devices (AMD) Stock Still Looks Undervalued Despite Its 235% Run Yahoo Finance Why Advanced Micro Devices Stock Is Up Today The ...\n- Broadcom CEO Hock Tan Just Shared Bad News for Nvidia and AMD Shareholders - The Motley Fool: Broadcom CEO Hock Tan Just Shared Bad News for Nvidia and AMD Shareholders The Motley Fool...\n- Advanced Micro Devices, Inc. (AMD.SN) Seasonal returns chart - Yahoo Finance UK: Advanced Micro Devices, Inc. (AMD.SN) Seasonal returns chart Yahoo Finance UK...",
+        "sources": [
+          {
+            "title": "AMD Stock Is Gaining Thursday: What's Going On? - Benzinga",
+            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQV93RzdLZEE5T0V0Z0JveDdTSVJ3U3Z1bkdmZlNNcW1sWm9kRkZhcWx5NlozUWVaV1pjamtKdUwxczYxMzdNa3A0aDBfcUV0WTM2WDcwZG1hQnUzUHRxMkxDcTBnWTZKMkN0eVk2cURDZTJ1amhfWGVlNXFFLVROTGJva3FUWnlEemZyWXFTSnVHMUNET0dBSENobWdhUQ?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Broadcom CEO Hock Tan Just Shared Bad News for Nvidia and AMD Shareholders - The Motley Fool",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWS1IdVUwaExTbUNmdEJwZkVZWkFhZnBRNGJ4T1hXR3hYSWRZR0g5Smc0MVdFb0pzX05VbkVFM256M0tNZkk5Nk5fX09CMHpOUlY5Si1CRDVEeXBtQ1N5MVlDUzBMYk9KUFJaZHFYWWM0aWFKc3lOSm03M1QwQ2FsTzVlMmNVVE9adkI3R3NYSE5yNzktcmg1UXJRUU1xREo2bm5yaVpubFVNaTVDS0xCd29mUG81SVFK?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Advanced Micro Devices, Inc. (AMD.SN) Seasonal returns chart - Yahoo Finance UK",
+            "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAyRU1TdXl5M1dtLVVzVXJhUVBCMDVlNzB0UUl4MDZCdktBSW9qZVJIWGQzOVB3Z2dpeXRSVlo1WkdrVGstc1FaSXZMc1l2TVlEaFljQUt4NThjRkZTYlpGSi00RTU?oc=5",
+            "provider": "Google News"
+          }
+        ]
+      },
+      {
+        "ticker": "MU",
+        "name": "Micron Technology, Inc.",
+        "price": NaN,
+        "changePercent": NaN,
+        "summary": "[AI 요약 대기 중 - 아래 원문 데이터 포함]\n\n- Micron Stock Slips Despite Record Q1 Earnings, Revenue: Details - Micron Technology (NASDAQ:MU) - Benzinga: Micron Stock Slips Despite Record Q1 Earnings, Revenue: Details - Micron Technology (NASDAQ:MU) Benzinga...\n- Micron Technology, Inc. Reports Record Results for the First Quarter of Fiscal 2027 - Yahoo Finance: Micron Technology, Inc. Reports Record Results for the First Quarter of Fiscal 2027 Yahoo Finance...\n- Micron Outlook Underwhelms Investors After AI-Fueled Stock Rally - Bloomberg: Micron Outlook Underwhelms Investors After AI-Fueled Stock Rally Bloomberg...",
+        "sources": [
+          {
+            "title": "Micron Stock Slips Despite Record Q1 Earnings, Revenue: Details - Micron Technology (NASDAQ:MU) - Benzinga",
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQ2k0RE1qQTZZUjNac21ObFpKMmpFR2I2LXVLYUtsckl0UmhPWmRDWEJsNlJFWi1wcFAtZURDMGNvVWdrQWVXbElIOHIyMU95N3RCWnZja1AyOS1QVnFLLXFOb09VLUZzNmN0SmhWTF9jZHY3Yjg3OFk1MEpBd2M2dG1Ua1o1RzBBclE?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Micron Technology, Inc. Reports Record Results for the First Quarter of Fiscal 2027 - Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWDNEUWM5YnBjWGYzalhnQTk4X1ZaVHdmQjlFcWlqQXE1SUJzcGF6Z2E1TTBQYzJvXzVGeTM4VUNzdU0wdXF4ekhLeVN3M2t3emlOMUR6SmctbDgtX0FxMTdRNE5FSVNMcEowZlh1VmFfTEdwOGpXUE9SQ3ppNUlySnJ2c05QVGhCMS0tUjFfakJlOGxCbW1xWXhWbGlGQQ?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Micron Outlook Underwhelms Investors After AI-Fueled Stock Rally - Bloomberg",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbTVGSXNERTVZNDJTRnk1S2o1bnlBQWNUYWNMMDdEbjhLZVBhRDhEMVZvR2YtZWMteGVTMUh0MEd2VUF5TzVtbW9KaVgtQWJpd2Qza09EblBRUk1ydEJxbG1iQk1sYThQOUhGV3JvVEZSMVNuNFpDUXFZdUZBU2JFQ3lLQkdsTnhHTmpEZXlyOTBkdUNqTUwyWUVfaFVtS200Ny1iZ3AyUGhiSFZhVWtDbVpra2kzZw?oc=5",
+            "provider": "Google News"
+          }
+        ]
+      }
+    ]
+  },
   "2026-12-17": {
     "date": "2026-12-17",
     "lastUpdated": "02:06 AM KST",
