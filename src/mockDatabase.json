@@ -18,9 +18,111 @@
     {
       "ticker": "MU",
       "name": "Micron Technology, Inc.",
-      "earningsDate": "2026-12-17 AMC (마감 후)"
+      "earningsDate": "2027-03-24 AMC (마감 후)"
     }
   ],
+  "2026-12-19": {
+    "date": "2026-12-19",
+    "lastUpdated": "01:04 AM KST",
+    "summaries": [
+      {
+        "ticker": "LITE",
+        "name": "Lumentum Holdings Inc.",
+        "price": NaN,
+        "changePercent": NaN,
+        "summary": "[AI 요약 대기 중 - 아래 원문 데이터 포함]\n\n- Lumentum Holdings Inc. (LITE) Stock Forecasts - Yahoo! Finance Canada: Lumentum Holdings Inc. (LITE) Stock Forecasts Yahoo! Finance Canada...\n- Why Lumentum Holdings Stock Rose Today - Moomoo: Why Lumentum Holdings Stock Rose Today Moomoo...\n- Lumentum Holdings Inc (LITE) Stock Up 7.7% but GF Value Says Overvalued -- GF Score: 76/100 - GuruFocus: Lumentum Holdings Inc (LITE) Stock Up 7.7% but GF Value Says Overvalued -- GF Score: 76/100 GuruFocus...",
+        "sources": [
+          {
+            "title": "Lumentum Holdings Inc. (LITE) Stock Forecasts - Yahoo! Finance Canada",
+            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNWZCUTd5c0xXS1RFTWFGMnJ1eEtaLW9vYW12T3lGaFZ6amlwOGNsdm5JVC0tTmxNVDNRbDlTWkFkaXhOTGRqNVRfeFFXOTBjVzAySlJmUEU1Z3EzdEgyWEhPNHNQTzhCeEw5NXZCb3J5TWpSdEY4dGViWERGTWtrZzF6M2xLTEphSmNxQmJ6VmtJS2c?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Why Lumentum Holdings Stock Rose Today - Moomoo",
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbndaRTVSSG93N1poU1FRa1p2V282Sl83YjZITTZ0OHo2Z1JqWl9PcDhQT3dDTDBHMWMyeFFyWWU3QmVvbExWc0hsNDYzcW13czdldFBjSzJjWC1JWGtRWkdHcFM5c2tDT2xRS1NxLVRJeWNtT0xKbHZ1ZmtCc1M3d0t4SGszRWFCWUE?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Lumentum Holdings Inc (LITE) Stock Up 7.7% but GF Value Says Overvalued -- GF Score: 76/100 - GuruFocus",
+            "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOODhQUDU4YUxtUlhfX0lVblJwMUJJM2p5N05vNF9KX1Bkcm9rXzZkX1c5X3cyNlYzdU1vemdKR0gtMWJxSUYtVWhWQTFRS2s0cTRvOHE1YjFKS24xek95WWtnWjNYMGpPYWtOS2N4Q0Z2UGdGX0ZsbUtqVW1xalVOYkV3NmtVZDBWUTROTTNzVTJLT2Vid003REhkVktDS2VPeXRBalNkZjJwZTlZOGp6blNIc0pjOWg5dWlMRGdB?oc=5",
+            "provider": "Google News"
+          }
+        ]
+      },
+      {
+        "ticker": "INTC",
+        "name": "Intel Corporation",
+        "price": NaN,
+        "changePercent": NaN,
+        "summary": "[AI 요약 대기 중 - 아래 원문 데이터 포함]\n\n- What Intel (INTC) Told UBS About Server Chip Demand - Yahoo Finance: What Intel (INTC) Told UBS About Server Chip Demand Yahoo Finance...\n- A 65-Year-Old Who Bought 1,000 Intel Shares at $36 Has Watched a Six-Month Slide Send It Down 57%. Here's What's Left of His $98,000 Gain - 24/7 Wall St.: A 65-Year-Old Who Bought 1,000 Intel Shares at $36 Has Watched a Six-Month Slide Send It Down 57%. Here's What's Left of His $98,000 Gain 24/7 Wall St....\n- INTC Deadline Alert: SueWallSt Reminds Intel Corporation (INTC) Investors of Securities Class Action Deadline on January 12, 2027 - Morningstar: INTC Deadline Alert: SueWallSt Reminds Intel Corporation (INTC) Investors of Securities Class Action Deadline on January 12, 2027 Morningstar...",
+        "sources": [
+          {
+            "title": "What Intel (INTC) Told UBS About Server Chip Demand - Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQ0JCYm9ndzBSV25GNHEzRzVGeW11Z0NBMXh6VEI2TVVjdmRZTVpVYUlFOWZ6b2x6blFVT3FNeUZIMW5UMTc3UjdkQlpuZmdTSjhwY1lUZWVjRXVUV3A0RGthcUFUWW9KaHdwN21Ob1VuUDJUNTd3T2NSb0ZZYXZKdzR1Snd2QmttVmNuNHFJYUpaaU9ldEE?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "A 65-Year-Old Who Bought 1,000 Intel Shares at $36 Has Watched a Six-Month Slide Send It Down 57%. Here's What's Left of His $98,000 Gain - 24/7 Wall St.",
+            "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQakIwaG5BbWRNN0NDS28xYWVLQU1nbmJHRkJfaGtsc2tiMGdsYnJiTkRVN1NfUW1JclRBT21FVDdjSnlsaS1EcG9jeHBrS1UtdUNJdjRxYU9aTExITlJIZWd6d0JJTXM5QjVwYlo1VG1DYjJWT0NIMUVZbkcxcjJUR25xQS1PREp0NzNKQk1GdDBjUU1yTUc2V3U0S09Sa2pBS1FPRXB4TjB4MjlYQk85MnNQYUVVRzJ2MjFvRHc4a0pLRlZ4bm91aXNpS0d2bG9HTFE4RGRGejNsQmgweGx1Ulc1UHN1YnMwemZvcUhxZzE4bjdFUXpVM0txeVB3MWo0NWRj?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "INTC Deadline Alert: SueWallSt Reminds Intel Corporation (INTC) Investors of Securities Class Action Deadline on January 12, 2027 - Morningstar",
+            "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQYUFGN0RkckxleUxuQmVkQ1E4WFN1aWcxNE5MZS0xQXkyQTlvRVVueGY1d0xzRzFRRmtYQm5JQnF2TEtPc0ladnJ6ZlV2SGF3UUdpSUR0Uk9BcmVxalk4dUVpMDdJQ3FET1Z6QWRNMloyR0Y5MEpXTFk2a0lKc1ZuLTkxNmNGUkdvdEVoRXE0YUlGejdDNUk0b0N1MXptTk9tdDE0ZnVmSXhub0h0a3ZHeE91bktDUVc1dmhrTHlQdTFNYXFNV3MybFgzdVYzR2ZMUlItWmpJbDB1ZG0xRUFiOG1jQW1NWWtIX2FKY1BlNVIxV1VnOWdDTGo0anBldnBKdmpBUTFNS3FwbE9PLW9kQktXS3A?oc=5",
+            "provider": "Google News"
+          }
+        ]
+      },
+      {
+        "ticker": "AMD",
+        "name": "Advanced Micro Devices, Inc.",
+        "price": NaN,
+        "changePercent": NaN,
+        "summary": "[AI 요약 대기 중 - 아래 원문 데이터 포함]\n\n- AMD Stock Jumped 22% Right After Lisa Su’s Planned Sale - Yahoo Finance: AMD Stock Jumped 22% Right After Lisa Su’s Planned Sale Yahoo Finance...\n- AMD: A $300 Billion AI Reckoning Is Coming (NASDAQ:AMD) - Seeking Alpha: AMD: A $300 Billion AI Reckoning Is Coming (NASDAQ:AMD) Seeking Alpha...\n- Advanced Micro Devices Shares Gain in Overnight Trading - Advanced Micro Devices (NASDAQ:AMD), Bank of Am - Benzinga: Advanced Micro Devices Shares Gain in Overnight Trading - Advanced Micro Devices (NASDAQ:AMD), Bank of Am Benzinga Why Is Advanced Micro Devices Stock Falling Today? Yahoo Finance AMD Could Be Headed ...",
+        "sources": [
+          {
+            "title": "AMD Stock Jumped 22% Right After Lisa Su’s Planned Sale - Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSVFvX1lTVFlucVQtSlJKUzcyRUJnNVBFYmtWWHpkd0xHeFJiWTdORE45WlM1RkxMdWRDVE5NTnlSaS1vSmQtT21ESkJBUkwwU2tNNWY5VEVYbVI0WWFzY29GSkVEX21CeFp2dmZHdGVMdEFPOXVMZUZ5T29hNFVKVmVfWHUwTG11VU1LU1FRellnQ2c?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "AMD: A $300 Billion AI Reckoning Is Coming (NASDAQ:AMD) - Seeking Alpha",
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZGZ1WWs2SjFNUjAwUkY3OHkySWVFQTRsQUdja1F1RS1aZ3JIR0VtdnQtdFZ2MHczSllzbHgwSkJ5b05FMjhRNHZCajM3V2tmWGhSNWpwUnJxT0NUTWY0VnU2cTMyRVBXWnR2a1hzN3hWYTYwLTJoSlp1RW9Oclg5amFJNG5OUnhN?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Advanced Micro Devices Shares Gain in Overnight Trading - Advanced Micro Devices (NASDAQ:AMD), Bank of Am - Benzinga",
+            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSHo0WkRKbmZPVmt5R1FCdEJIYWwtc0tVRUZtQUhVMnlvQWpLN3lHdU85SnJRSW5HakY0ZGtnTVdZUUZsQl9YZ2Rsb203bnVYdFl3YkdtZXFkSjdWMHFIWFBvU1BPeUNqQmt3MHpacmxpY2E4c1lIVGpPYVd2RlRWRHZCNlJ0dHJKRmFMWU5TSDBxR3hwT29vY0pCVnU3V3RBN091cmFEQlhzLTBnRzZjMVV3?oc=5",
+            "provider": "Google News"
+          }
+        ]
+      },
+      {
+        "ticker": "MU",
+        "name": "Micron Technology, Inc.",
+        "price": NaN,
+        "changePercent": NaN,
+        "summary": "[AI 요약 대기 중 - 아래 원문 데이터 포함]\n\n- Micron Slides After Sales Outlook Fails to Impress Investors - Bloomberg: Micron Slides After Sales Outlook Fails to Impress Investors Bloomberg...\n- Why Goldman Sachs Upgraded Micron (MU) Despite a Lower Target - Yahoo Finance: Why Goldman Sachs Upgraded Micron (MU) Despite a Lower Target Yahoo Finance...\n- Micron Stock Falls After Earnings Beat, $19 Billion Buyback - Micron Technology (NASDAQ:MU) - Benzinga: Micron Stock Falls After Earnings Beat, $19 Billion Buyback - Micron Technology (NASDAQ:MU) Benzinga...",
+        "sources": [
+          {
+            "title": "Micron Slides After Sales Outlook Fails to Impress Investors - Bloomberg",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbTVGSXNERTVZNDJTRnk1S2o1bnlBQWNUYWNMMDdEbjhLZVBhRDhEMVZvR2YtZWMteGVTMUh0MEd2VUF5TzVtbW9KaVgtQWJpd2Qza09EblBRUk1ydEJxbG1iQk1sYThQOUhGV3JvVEZSMVNuNFpDUXFZdUZBU2JFQ3lLQkdsTnhHTmpEZXlyOTBkdUNqTUwyWUVfaFVtS200Ny1iZ3AyUGhiSFZhVWtDbVpra2kzZw?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Why Goldman Sachs Upgraded Micron (MU) Despite a Lower Target - Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMGFRZXN3RTdzenNNNjJuZm5xSmFZcU5WNnpvUTVCeFBPeFZDWVB1NEloN1ZPbXc0RFdNclhENWF5NFJfSjRmaFZ0b2ZNMmdoRV94WUNDbVBqdXFOYnNsVXBVbk9HdUlEN1dKWU5iQTBZX3BnZk5ER0VtRThTMEpTaVN1TG45b2c2WTVXaEdhUFdrNDlwOHFJc1I5eWRiMXM?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Micron Stock Falls After Earnings Beat, $19 Billion Buyback - Micron Technology (NASDAQ:MU) - Benzinga",
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdXE4aTJvV2VMcGdEM3hDeHBKbXBGOFRteTBpQzhpNW9mVjlWdkxOc19qOXE4MzZHaXZKYUN3UWNWV3RrTGo5NWNMcE5lZmR6cGFBNDZLZ0VYT2lRbU14MGZpdU82c3Jzc2hIdWhYU1phNmRKdUpCQVRSUkFSeVhaSURmZUNublJzclRfZVZsal9nbmR5dTZfS00tSUlWU2x4OFFqdXJVZldlZHdjOGU5UklhTQ?oc=5",
+            "provider": "Google News"
+          }
+        ]
+      }
+    ]
+  },
   "2026-12-18": {
     "date": "2026-12-18",
     "lastUpdated": "01:17 AM KST",
