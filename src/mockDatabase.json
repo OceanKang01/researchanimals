@@ -21,6 +21,108 @@
       "earningsDate": "2027-03-24 AMC (마감 후)"
     }
   ],
+  "2026-12-22": {
+    "date": "2026-12-22",
+    "lastUpdated": "03:08 AM KST",
+    "summaries": [
+      {
+        "ticker": "LITE",
+        "name": "Lumentum Holdings Inc.",
+        "price": 688.78,
+        "changePercent": -0.35,
+        "summary": "[AI 요약 대기 중 - 아래 원문 데이터 포함]\n\n- Is Lumentum Holdings Stock Outperforming the S&P 500? - Yahoo Finance: Is Lumentum Holdings Stock Outperforming the S&P 500? Yahoo Finance...\n- Why Lumentum Holdings Stock Rose Today - Moomoo: Why Lumentum Holdings Stock Rose Today Moomoo...\n- What's Going On With Marvell Technology Stock Monday? - Benzinga: What's Going On With Marvell Technology Stock Monday? Benzinga...",
+        "sources": [
+          {
+            "title": "Is Lumentum Holdings Stock Outperforming the S&P 500? - Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUTdWSHZHaXFiMjhKeGcwM05tcHQyWlhUYVpwQnRTWnVadjU0VkpYT1J0V3FXcXNXSXBzSlZvWk80VDNrQzZmZVhKYU9zT21Vb3pxLUhnS2hrNURieUtOQWhKSTNoV0RhQ0VtaG1SNjZ2bmR5ZkJMNWtSSmhISTJSNkZZak5HOEEwOGx2VFpvcEIyVWt6c1c4MDh6T2xQYU9EdzJxUlg5UQ?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Why Lumentum Holdings Stock Rose Today - Moomoo",
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbndaRTVSSG93N1poU1FRa1p2V282Sl83YjZITTZ0OHo2Z1JqWl9PcDhQT3dDTDBHMWMyeFFyWWU3QmVvbExWc0hsNDYzcW13czdldFBjSzJjWC1JWGtRWkdHcFM5c2tDT2xRS1NxLVRJeWNtT0xKbHZ1ZmtCc1M3d0t4SGszRWFCWUE?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "What's Going On With Marvell Technology Stock Monday? - Benzinga",
+            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObVBsckJuRnFxTldlaDlZY2JjdnR6ZmVXNWVMYmFMV2g4NTU3NzZ0QTRqQVhKVDhnY1NDRTFXMzJCdGxucjRaRGlfU1RQT1NKcE1HUjBFYUpUdVdTWW0zM25Vem9HZC1fMXE3cXdZLUdXTWhQU0dva2RoRXk3SlVKTzdwT1BucFE1T1RnamYyV05HREdWNEVYRDdONXhyRjRnWGt3RFFSQWxkZw?oc=5",
+            "provider": "Google News"
+          }
+        ]
+      },
+      {
+        "ticker": "INTC",
+        "name": "Intel Corporation",
+        "price": 59.2,
+        "changePercent": 0.68,
+        "summary": "[AI 요약 대기 중 - 아래 원문 데이터 포함]\n\n- Intel: An Awkward 2027 Before A Strong 2028 (NASDAQ:INTC) - Seeking Alpha: Intel: An Awkward 2027 Before A Strong 2028 (NASDAQ:INTC) Seeking Alpha...\n- Intel Corporation (INTC) Positioned to Meet Demand for Non-Taiwanese Advanced Chip Capacity - Yahoo Finance: Intel Corporation (INTC) Positioned to Meet Demand for Non-Taiwanese Advanced Chip Capacity Yahoo Finance...\n- INTC Deadline Alert: SueWallSt Reminds Intel Corporation (INTC) Investors of Securities Class Action Deadline on January 12, 2027 - Morningstar: INTC Deadline Alert: SueWallSt Reminds Intel Corporation (INTC) Investors of Securities Class Action Deadline on January 12, 2027 Morningstar...",
+        "sources": [
+          {
+            "title": "Intel: An Awkward 2027 Before A Strong 2028 (NASDAQ:INTC) - Seeking Alpha",
+            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdzhPQTN4d1RNVHNadkRGS0t1ejQxZVRVT1JxdjRadVZVM21tRkRWZXpRUlotdWc1VXNWQ3ZKMVBFWXdrelFyRzNUcFlIVzBjMFBGMUh4RXNUVFlpTzNsWXdLUlJmUDdyQ2pGNjdvUTlIblpybDc1T2JmUU5zVl8yX19HVENYS3VBbFdn?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Intel Corporation (INTC) Positioned to Meet Demand for Non-Taiwanese Advanced Chip Capacity - Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPelpzWnZXcF9BZEg4anpuamRUczBCZnJrZjNKZ21BVm9MbGlMMGdQZExZems2YmxLak1nN1RCZFZ1VzlTWUxwU0JudXFGc1NTWXhzUTNpSk9KSDBaTmxMcGZDZW9LQlJDbjc0cWpZSHJVX2tNQnFRRmcxTTA5QlRESUJ4QmtQTm9QMkgwNjBONzJwRms3ZlRtNm1nZWF5czk3?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "INTC Deadline Alert: SueWallSt Reminds Intel Corporation (INTC) Investors of Securities Class Action Deadline on January 12, 2027 - Morningstar",
+            "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQYUFGN0RkckxleUxuQmVkQ1E4WFN1aWcxNE5MZS0xQXkyQTlvRVVueGY1d0xzRzFRRmtYQm5JQnF2TEtPc0ladnJ6ZlV2SGF3UUdpSUR0Uk9BcmVxalk4dUVpMDdJQ3FET1Z6QWRNMloyR0Y5MEpXTFk2a0lKc1ZuLTkxNmNGUkdvdEVoRXE0YUlGejdDNUk0b0N1MXptTk9tdDE0ZnVmSXhub0h0a3ZHeE91bktDUVc1dmhrTHlQdTFNYXFNV3MybFgzdVYzR2ZMUlItWmpJbDB1ZG0xRUFiOG1jQW1NWWtIX2FKY1BlNVIxV1VnOWdDTGo0anBldnBKdmpBUTFNS3FwbE9PLW9kQktXS3A?oc=5",
+            "provider": "Google News"
+          }
+        ]
+      },
+      {
+        "ticker": "AMD",
+        "name": "Advanced Micro Devices, Inc.",
+        "price": 504.94,
+        "changePercent": -1.54,
+        "summary": "[AI 요약 대기 중 - 아래 원문 데이터 포함]\n\n- Cathie Wood’s ARK Boosted Its AMD Stake by 14% in Two Weeks. The Chip Stock Just Fell 3% Today After an 18% Weekly Surge - Yahoo Finance: Cathie Wood’s ARK Boosted Its AMD Stake by 14% in Two Weeks. The Chip Stock Just Fell 3% Today After an 18% Weekly Surge Yahoo Finance...\n- What Is Going on With AMD Stock on Monday? - Benzinga: What Is Going on With AMD Stock on Monday? Benzinga...\n- Prediction: A $10,000 Investment in AMD Made Now Will Be Worth This Much by the End of 2027 - The Motley Fool: Prediction: A $10,000 Investment in AMD Made Now Will Be Worth This Much by the End of 2027 The Motley Fool...",
+        "sources": [
+          {
+            "title": "Cathie Wood’s ARK Boosted Its AMD Stake by 14% in Two Weeks. The Chip Stock Just Fell 3% Today After an 18% Weekly Surge - Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVXdLNU5PemVoallreURQeGN6N2VQY3ZxSlZNMjMzWFd5Y05XRTNNOVk4V0o4VEhLUnRHQTNkbVZwSlNweDA5cU5namVsdmtVOVNwT0ZXSmJIS1BrM19TUElfazZMa0pIanRXeElnbWZ4aW9SUzhQWjBsY2RydzVrT1lHX3JscWlrWkdOQllJV3dKYUJnM1dn?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "What Is Going on With AMD Stock on Monday? - Benzinga",
+            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPd0JRSGNFanJCcDhjSVpTM1piYzBxdC1OWFZKc1oxeU9vbGFLbWVNNVJnZF9qVWcwSmt2VUlDMkhrU3VRaDI5TUhkVVV1VnhyR3BpLWIyV2ZFcmRXcy1uWXZLVEc5ay1tVTRob0Itc29wQzRKQVpNUVJBQ3p1aGVRMUctZVlVNUpJV3hqREFTYW53VXRibzVGTkk4bmg?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Prediction: A $10,000 Investment in AMD Made Now Will Be Worth This Much by the End of 2027 - The Motley Fool",
+            "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbV9pVzhQRklia2hZMHdpaUxRSzd1bC1JTUF5WVdSalhSRmdOa0J2d045X3NzbEZMTzI4Sk9KVllGSUV2M1VzX2RqRjI1NGlQb1lCWUtwLVhPMHVPLWYzd0R1VHV4MTNJZ0RKS29WSHBjMnVIR3JzQldraDB2UU4wU3Q1S2VDeko3OEY2WHdBcE5hck9XX1hqZHFlWUdVOTF1QTRkT3Ffb3ZjMlo0VTRmWWh6WDItb1Y2X2pabWxLZDJlQ3dRQzh6dWw5XzZhbm9F?oc=5",
+            "provider": "Google News"
+          }
+        ]
+      },
+      {
+        "ticker": "MU",
+        "name": "Micron Technology, Inc.",
+        "price": 800.0,
+        "changePercent": -0.79,
+        "summary": "[AI 요약 대기 중 - 아래 원문 데이터 포함]\n\n- What's Going On With Micron Technology Stock Monday? - Benzinga: What's Going On With Micron Technology Stock Monday? Benzinga...\n- Micron Technology, Inc. (MU) Stock Forecasts - Yahoo! Finance Canada: Micron Technology, Inc. (MU) Stock Forecasts Yahoo! Finance Canada...\n- Micron: Investors Are Selling For The Wrong Reasons, Making It An Even Stronger Buy (MU) - Seeking Alpha: Micron: Investors Are Selling For The Wrong Reasons, Making It An Even Stronger Buy (MU) Seeking Alpha...",
+        "sources": [
+          {
+            "title": "What's Going On With Micron Technology Stock Monday? - Benzinga",
+            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZmdQLVAwb1pUVkRiZUhJeVMzcUstQTdtWGY2MUVMdHNlUExEUFFhaWJPU25YbC1oZmJtMXFsNHl5WUM4c3FZal9nQjJoTDJuc2Z4T3pEdkUtUUhualFBNmxHV1pzMEQ4dF96VVJUZVE1cjNUOTU5ay1rNENMSTdjOHFpZUZRN1Q0M05sQ3ZTMUpuTmtMTmFnT2RqNExwb1pWQndvcm9jZzZ0QQ?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Micron Technology, Inc. (MU) Stock Forecasts - Yahoo! Finance Canada",
+            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQamkzSmxZQ1ctaWdlcjFIb2NQbW9HVmFqQzN0cUFDeGVlcGhBTUVfUHIzLWhzcGtUTHFZOC15aExrREZ0TUxtaXpkek15MHlhMFNDeVZVWVZSS0lNdHhzcVo0dDFsVFBOTkFraGhUVEJBOVBYSVpkSGpCejA2TUtGRWJqMkw2Vmx5OHhCVy1pWXY?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Micron: Investors Are Selling For The Wrong Reasons, Making It An Even Stronger Buy (MU) - Seeking Alpha",
+            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbTY3ZHo0Y1U2Y09pendEVktBdTBxMFFRc29Rbzd5TnU2b0JEVjQzM1JIRENIYWdIOVlXYWtzUVFEeFpqM0NoU2R5SUlDUG5MbEVYMDlzdHhZWUhfX1BsLUtGN0dGUEhBaVlDcVd6TDVyenZwbWJVLTJTbUVpRGhRU1ZlWFNlc0tjOEhJLXp4OXVQS3JJTUhnQnY3SjN3aVo4VXpKOGNvdnlablBsNTU4S0xRd0E1YjRrSUR4UG05SQ?oc=5",
+            "provider": "Google News"
+          }
+        ]
+      }
+    ]
+  },
   "2026-12-21": {
     "date": "2026-12-21",
     "lastUpdated": "12:59 AM KST",
