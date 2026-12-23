@@ -21,6 +21,92 @@
       "earningsDate": "2027-03-24 AMC (마감 후)"
     }
   ],
+  "2026-12-23": {
+    "date": "2026-12-23",
+    "lastUpdated": "02:00 AM KST",
+    "summaries": [
+      {
+        "ticker": "LITE",
+        "name": "Lumentum Holdings Inc.",
+        "price": NaN,
+        "changePercent": NaN,
+        "summary": "[AI 요약 대기 중 - 아래 원문 데이터 포함]\n\n- Why Is Lumentum Stock Falling Tuesday? - Benzinga: Why Is Lumentum Stock Falling Tuesday? Benzinga...\n- Tech slide sends Lumentum Holdings lower by 10% (LITE) - Seeking Alpha: Tech slide sends Lumentum Holdings lower by 10% (LITE) Seeking Alpha...\n- Lumentum Holdings (LITE)'s True Value: Is It Overpriced? An In-Depth Exploration - GuruFocus: Lumentum Holdings (LITE)'s True Value: Is It Overpriced? An In-Depth Exploration GuruFocus...",
+        "sources": [
+          {
+            "title": "Why Is Lumentum Stock Falling Tuesday? - Benzinga",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQ0toWDZzYndmR29zUlU1aDBKeTR3RkxLLW01S09fZnQ3UXpfeHB3aFE3WmVVS2VIMnI1cjFEMFZzZHRxU3M2X0tuTGZyQm5aWWNqbnpTbncxazVKODkweFZsMzNQYVBXczlfZVN6bnlLNVpkNW1jTlFrYlZCYUpWUklnLWJEX3JsZG54YWJQcnNQNV9vbTVKaGV0Qy1tUlk?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Tech slide sends Lumentum Holdings lower by 10% (LITE) - Seeking Alpha",
+            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPc01mQ0dudk1JZzFSTUJnQ3V3aGRKdlo0eW5DaVZvY3lmZG5qU3ZUelBGMjdlQ2NhcmRKdUw4ZUNUc2lvOEZwN2l2MjN5Qzdvcks0WDhOVHRSV3ZZWGR3OVQ3WHR0NGc4MXZKcXBkRDZwWWd1UkVWemlhbTctNFA1eXNDaXpEaGhvdWZQTQ?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Lumentum Holdings (LITE)'s True Value: Is It Overpriced? An In-Depth Exploration - GuruFocus",
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcXFOY2hzX1VBR3Fpb3BBT19QeEszMW80U1VYWWRLb0R3N0lxSTQ3RFRUMExJcW84aktIMXdQbjVMUzdQNjVSUGU3eEcwS2FCM1NCT3hITUlTOWFNYVB4eDFJRUFwUFpMYVNmVnJiTWhjRGFtbFJVZ3o1Smh2aDZxenZ0dVRiZWFDOTNSZ3ZwcWdMOEY0Q29NRzdnajFMZmR6LUY3SThLckc4V1QwR2NaaXlLVQ?oc=5",
+            "provider": "Google News"
+          }
+        ]
+      },
+      {
+        "ticker": "INTC",
+        "name": "Intel Corporation",
+        "price": NaN,
+        "changePercent": NaN,
+        "summary": "[AI 요약 대기 중 - 아래 원문 데이터 포함]\n\n- Is Trending Stock Intel Corporation (INTC) a Buy Now? - Yahoo Finance: Is Trending Stock Intel Corporation (INTC) a Buy Now? Yahoo Finance...\n- INTC Deadline: INTC Investors Have Opportunity to Lead Intel Corporation Securities Fraud Lawsuit - Morningstar: INTC Deadline: INTC Investors Have Opportunity to Lead Intel Corporation Securities Fraud Lawsuit Morningstar...\n- Why Is Intel Stock Falling Tuesday? - Benzinga: Why Is Intel Stock Falling Tuesday? Benzinga...",
+        "sources": [
+          {
+            "title": "Is Trending Stock Intel Corporation (INTC) a Buy Now? - Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOd1A5b1JTdWwwSl9QUnc1SGplbU1WVlNoWlVoRjBLcFYxVE9zV2ZDUlpOa2ZKNkk0em5NcnE1VEZNOE1VRWpPcGRCcUd1dGpQVjlqMk5pUzc0YnJEbjVhcDNCcDVEcTV1QVhmSWhxd1NPcGJvd1h4dmpRYzhTckZyZy1mZUZBWWcxQ1RfdEJsSGJ1ZENRSTE5QTlRazNraUJ2aXAycg?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "INTC Deadline: INTC Investors Have Opportunity to Lead Intel Corporation Securities Fraud Lawsuit - Morningstar",
+            "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQSVBTVExLcEdlUEpldjE0enQtb1dxdF9UZ2ptcHRnXzNXVkRZZjd0azNNbmpOelNHMEVfSTB2bXp4Y2MtUnBYV1NVTmRMSW1odmZQZlVablhwSVpFWXAzeVl1Z2hwMEdJWnVwRklDaWdNMFlmSzhBMEdFZGM4dFBPSlBnTUVKMVFkVjAwSlU5QUFwZGhhODROUWROM3piMVZZbUo5Ums3VHZrQzdwQk5FVmZqOXRVTEZWeElpei05bjhVa2ZnT0VTV3diZjFZUC1LOGt5UFJQYnVyWnNXRjhiVGFldmtXcnA4eklHNEZ3?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Why Is Intel Stock Falling Tuesday? - Benzinga",
+            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaG13cHU3NXRfWmFjSERZYkp5R3hxSGVPYy1UUEFlbWxWLUNxX1NUbmM0Nk1ESVlxdUE4UzRocER6VTB3NFJ4T1lnRHV4WVdlSDhUX0xKaGZoT1U3eTVUTE1HSzZSdmdzVGRoTkRZdGdRYW1iTWN0aGNfMXB0MFNaeHNScEZ4Mk1TNHBDWGZPVW92TTdyUXN6T1U0SFZOdw?oc=5",
+            "provider": "Google News"
+          }
+        ]
+      },
+      {
+        "ticker": "AMD",
+        "name": "Advanced Micro Devices, Inc.",
+        "price": NaN,
+        "changePercent": NaN,
+        "summary": "[AI 요약 대기 중 - 아래 원문 데이터 포함]\n\n- Broadcom vs. AMD: Cathie Wood Bought One and Sold Half the Other - Yahoo Finance: Broadcom vs. AMD: Cathie Wood Bought One and Sold Half the Other Yahoo Finance...\n- Micron Just Delivered Incredible News for AMD and Intel Stock Investors for 2027 - The Motley Fool: Micron Just Delivered Incredible News for AMD and Intel Stock Investors for 2027 The Motley Fool...\n- AMD: Another Victim Of The AI Balance Sheet Crisis (NASDAQ:AMD) - Seeking Alpha: AMD: Another Victim Of The AI Balance Sheet Crisis (NASDAQ:AMD) Seeking Alpha...",
+        "sources": [
+          {
+            "title": "Broadcom vs. AMD: Cathie Wood Bought One and Sold Half the Other - Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaTZ5N21vcmRHaE5vcWFFa05Kb0h2aTJNQnAzS3B4NWtyWGFPRW1fQUszVTBYVC1QTnA5cTdaOWdPN05vVHgydWZSOVJxMXE2OGhRaUI3MVk3S2M4di03MTRPZGV2OF90SlM5Y196SkRiNE5kRDF4Yy1oUDZxc1h6ckR2OWNuTHNNb2NqTTM4VFYya3d4cUsw?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Micron Just Delivered Incredible News for AMD and Intel Stock Investors for 2027 - The Motley Fool",
+            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeW11NFhoWkFNbE5kVk9iMmFDOEwxdlVLZWhMdGFfZHJER2IwSDJkUEc5SVl1a0dTZXd3b3YwTjBVRkdkaEZBVUdVQlVidWFmdXp0R293ZXZiSl8ySENxZlB4OXZfSWwwaDR5aktWTFVQTC1BX0dWVEZGX3JvYWNMOXNkZHk2a2FGbU9jMllmeHc3WUtTOUFfRy04dDJMUTRRay1Mbk5QMUt1Z0RSZUdZRU5KQlF5RHJpTHc4bzZEREQ?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "AMD: Another Victim Of The AI Balance Sheet Crisis (NASDAQ:AMD) - Seeking Alpha",
+            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPc25DOHg4b2tObkthQmZGbnRpMTNnT1N4ZmhUNVViejNyUTdPRnhnVGd5ZENGZlJoNWdpaWNrLXVoTGhDaFZxZ2dRa19XSFFHR2JZbEVHRG5mOWpybXExLUxSSDRvTXJ6R0U0UDkzalRIUWdpdGhXc1dyR3NtMC1VbFhiZGxQdWFpcEpzU0oxRWFOT1dY?oc=5",
+            "provider": "Google News"
+          }
+        ]
+      },
+      {
+        "ticker": "MU",
+        "name": "Micron Technology, Inc.",
+        "price": NaN,
+        "changePercent": NaN,
+        "summary": "[AI 요약 대기 중 - 아래 원문 데이터 포함]\n\n",
+        "sources": []
+      }
+    ]
+  },
   "2026-12-22": {
     "date": "2026-12-22",
     "lastUpdated": "03:08 AM KST",
