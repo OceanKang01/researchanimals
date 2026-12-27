@@ -21,6 +21,108 @@
       "earningsDate": "2027-03-24 AMC (마감 후)"
     }
   ],
+  "2026-12-27": {
+    "date": "2026-12-27",
+    "lastUpdated": "01:16 AM KST",
+    "summaries": [
+      {
+        "ticker": "LITE",
+        "name": "Lumentum Holdings Inc.",
+        "price": 632.33,
+        "changePercent": -1.81,
+        "summary": "[AI 요약 대기 중 - 아래 원문 데이터 포함]\n\n- Lumentum Holdings Inc. Common Stock (LITE) Stock Price and Data - Business Insider: Lumentum Holdings Inc. Common Stock (LITE) Stock Price and Data Business Insider...\n- Lumentum: With Or Without Marvell, This Is Not The End (NASDAQ:LITE) - Seeking Alpha: Lumentum: With Or Without Marvell, This Is Not The End (NASDAQ:LITE) Seeking Alpha...\n- Lumentum Holdings Inc. (LITE) Stock Forecasts - Yahoo Finance: Lumentum Holdings Inc. (LITE) Stock Forecasts Yahoo Finance...",
+        "sources": [
+          {
+            "title": "Lumentum Holdings Inc. Common Stock (LITE) Stock Price and Data - Business Insider",
+            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5FOGNRUE5wLUg2ZFpRQ3VUQlpzV0VhUUJkeXRJdnVjN2pFY09lb2dlZnFKN3dmLUx5VkdxYVJtS0x1dWxpR2RBSmxkWGxzQTJrU3pvWVlRczN4a25Xb01lUmkxRXNHUTV4?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Lumentum: With Or Without Marvell, This Is Not The End (NASDAQ:LITE) - Seeking Alpha",
+            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPY1dXODhHVXdRSTFCY2VrUmhOLW1FRW5SQ25qSGE1Vmp4b1Q3cTZleXpnS0M2NXBaY0FwalhXMUM4dEU2VnZuUTE2a2ttbU85aml2WTNiYnJCYlNFNGplV3VSN3p1bFVzdlVvdzljS05lOTdiblJSaE04RnlIR2RyQ2VxM0Z1OWVxMzkxN1U4R21BUTA?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Lumentum Holdings Inc. (LITE) Stock Forecasts - Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONzV5TXBHNXE3dnRXT1FLOGZ5WW9acXhleWpsLVNTZ3lOMXhIa0pvOENHYVZxSkR5NDB0d2RMNko3b3RqcHpORS10QmlnQ1dkSktJeUlwYXZyc0dvbWNUX1RpeWxVcmpfVkRNcnI5WW12SGI4RVFjOW9NNEQzOFBmZ3BCUDRHbjVJd1k1Y05JeEE?oc=5",
+            "provider": "Google News"
+          }
+        ]
+      },
+      {
+        "ticker": "INTC",
+        "name": "Intel Corporation",
+        "price": 57.07,
+        "changePercent": -1.6,
+        "summary": "[AI 요약 대기 중 - 아래 원문 데이터 포함]\n\n- Intel Corp (INTC) Stock Price and Data - Business Insider: Intel Corp (INTC) Stock Price and Data Business Insider...\n- Intel Corp (INTC.F) | Stock Price & Latest News - Reuters: Intel Corp (INTC.F) | Stock Price & Latest News Reuters...\n- Is Trending Stock Intel Corporation (INTC) a Buy Now? - Yahoo Finance: Is Trending Stock Intel Corporation (INTC) a Buy Now? Yahoo Finance...",
+        "sources": [
+          {
+            "title": "Intel Corp (INTC) Stock Price and Data - Business Insider",
+            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9FbmZhTEk0WTNOOUdub2tBZUVEbWp5QXE5MVd4WnZIcDBlRjdWdVpyNDhKc3EwaVJCTXREZzAwdXNmOWVzY2VlVFExc01Rb3hJRl9RZVIxMWtTZk91a3RmdjkxTzJORkJW?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Intel Corp (INTC.F) | Stock Price & Latest News - Reuters",
+            "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5uZDRqRTdmQmdvZkV0cF9QenBiX3NTODRweFdOdlo5YXdnYWV2UWdpX29KdjRHNE41UG9ORF9OSzRpVDlHQlJPMlExb3lBZU04RThCeTBQd3pZbjlNWXIxS0RfajdkNFdxaDhhYUdn?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Is Trending Stock Intel Corporation (INTC) a Buy Now? - Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOd1A5b1JTdWwwSl9QUnc1SGplbU1WVlNoWlVoRjBLcFYxVE9zV2ZDUlpOa2ZKNkk0em5NcnE1VEZNOE1VRWpPcGRCcUd1dGpQVjlqMk5pUzc0YnJEbjVhcDNCcDVEcTV1QVhmSWhxd1NPcGJvd1h4dmpRYzhTckZyZy1mZUZBWWcxQ1RfdEJsSGJ1ZENRSTE5QTlRazNraUJ2aXAycg?oc=5",
+            "provider": "Google News"
+          }
+        ]
+      },
+      {
+        "ticker": "AMD",
+        "name": "Advanced Micro Devices, Inc.",
+        "price": 481.1,
+        "changePercent": -1.34,
+        "summary": "[AI 요약 대기 중 - 아래 원문 데이터 포함]\n\n- Advanced Micro Devices (AMD), Why Is Fresh Attention Building Around It? - Yahoo Finance: Advanced Micro Devices (AMD), Why Is Fresh Attention Building Around It? Yahoo Finance...\n- Wall Street Expects AMD Stock to Jump 33% by the End of 2027. Can It Deliver? - The Motley Fool: Wall Street Expects AMD Stock to Jump 33% by the End of 2027. Can It Deliver? The Motley Fool...\n- Prediction: The Biggest Stock Market Surprise of 2027 Could Be AMD - 24/7 Wall St.: Prediction: The Biggest Stock Market Surprise of 2027 Could Be AMD 24/7 Wall St....",
+        "sources": [
+          {
+            "title": "Advanced Micro Devices (AMD), Why Is Fresh Attention Building Around It? - Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVUY2SVVkWV84Z1Z1MWNDcHhqb0YtaEpUNm9KbG43WUUyc1lkZGZYZldrMjJmUGtMblFWMWZRS0VZOU5vc0gxek1seXRsdDVuZ09KU3FrMHZybURyVE12NmR3QzEzbXVkM1JQN0tTWTNGaG5XQUd1VS1nenptYnpTLTdqaFg4MF80QkJkOTJDYjlLZ2hrTVRyb1ZUSQ?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Wall Street Expects AMD Stock to Jump 33% by the End of 2027. Can It Deliver? - The Motley Fool",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOczJwazFldWZBcWlwYlIwQk9HVWhKcmRfcEtBcEpySGR6VlpOazhkcWpHVUxic2RNM0FNd3RtV1pLNnBucHBsUTJ5VjlMSUpQLTFXVC1sQU9OamQ4ZFhkMDBTVUVYN2p0SVJUVTB6MUR0UkV0QUEwTE55emduLXZBcjlZajU5VGlSQUlYRDNNOTk1YXFiaGRaRzM0TnhvNHprLV9iZkl2Y29oakMxS2oyWVd1T0dOQkc5?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Prediction: The Biggest Stock Market Surprise of 2027 Could Be AMD - 24/7 Wall St.",
+            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQVcwSjNWS3VSVkJSSUh6X2tsVlpacGZoZEVfb01hczR5aXlsLVpuczFlT2RieWhQWGd4TXctNXFtVXlYbVJqdDF2d2pRZFlobmxoZ3Nsd2s4bmpSNURacEl3d0hJaXR4SHE2TWJtTS1vOWcxM09kZGEzYWJpLUNGMFhFalFaSVdZRXJhaWVzcWtkcjlsazBfRjJsU3E2MlpKQmk2d2s0SU5JTDBMU2c?oc=5",
+            "provider": "Google News"
+          }
+        ]
+      },
+      {
+        "ticker": "MU",
+        "name": "Micron Technology, Inc.",
+        "price": 760.19,
+        "changePercent": -1.41,
+        "summary": "[AI 요약 대기 중 - 아래 원문 데이터 포함]\n\n- Micron Technology, Inc. (MU) Stock Price and Data - Business Insider: Micron Technology, Inc. (MU) Stock Price and Data Business Insider...\n- Micron Technology, Inc. (MU) Stock forecasts - Yahoo Finance UK: Micron Technology, Inc. (MU) Stock forecasts Yahoo Finance UK...\n- Is This the Most Undervalued Stock Heading Into 2027? - 24/7 Wall St.: Is This the Most Undervalued Stock Heading Into 2027? 24/7 Wall St....",
+        "sources": [
+          {
+            "title": "Micron Technology, Inc. (MU) Stock Price and Data - Business Insider",
+            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE11S2FMbmtCZlFTbGpjVFlZNzN5b1o2RG5UM0hlS0t3MGxEbmtpM001NnRaeDdqMFhmOFdxZUhpaGVxZGotVC1yWHNWSWQ3T0tEcGpZMVRHVnNHSDdOMWJuY3d6QzhoUQ?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Micron Technology, Inc. (MU) Stock forecasts - Yahoo Finance UK",
+            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTlQ0SEZhLUc1VzhLQ2stMmhXM2U5a01tejlmYWRKazRvSEVBTXlQWTRyLWMtNlhGdnhZaVNRekZoUGl6SldaUnhtNkVRemxZM1NaclczTW5Oa0tCVzcyRjJnSFM1bmQ4ZExxdjlkVTlpbUdMNXBNT0hpRVhxZUxCMFBRN0tvZ3d1Vlo1LVd1elE?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Is This the Most Undervalued Stock Heading Into 2027? - 24/7 Wall St.",
+            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY19obnpfQ3JEWnVybVJCM0xXWTY5UkhRbGRpR09HU3hleV8tNjR6OFBVX3BqZnBRNWQxTjJFSm5jcHpNdDBjc2pfY3Bad3BHeUNTOGlXMlNHVlRQcFhSdlY4VEJKakJlNUxxMmNlaDhpS1Q3VEZ3WUktNWlEYUUzR2lYekVXMzRGRlFZNVNuMGxBWWQySHQ4dmxVbG8?oc=5",
+            "provider": "Google News"
+          }
+        ]
+      }
+    ]
+  },
   "2026-12-26": {
     "date": "2026-12-26",
     "lastUpdated": "02:06 AM KST",
