@@ -21,6 +21,108 @@
       "earningsDate": "2027-03-24 AMC (마감 후)"
     }
   ],
+  "2026-12-28": {
+    "date": "2026-12-28",
+    "lastUpdated": "01:58 AM KST",
+    "summaries": [
+      {
+        "ticker": "LITE",
+        "name": "Lumentum Holdings Inc.",
+        "price": 632.33,
+        "changePercent": -1.81,
+        "summary": "[AI 요약 대기 중 - 아래 원문 데이터 포함]\n\n- Lumentum Holdings Inc. Common Stock (LITE) Stock Price and Data - Business Insider: Lumentum Holdings Inc. Common Stock (LITE) Stock Price and Data Business Insider...\n- Lumentum: With Or Without Marvell, This Is Not The End (NASDAQ:LITE) - Seeking Alpha: Lumentum: With Or Without Marvell, This Is Not The End (NASDAQ:LITE) Seeking Alpha...\n- Lumentum Holdings Inc. (LITE) Options Chain - Yahoo Finance - Yahoo! Finance Canada: Lumentum Holdings Inc. (LITE) Options Chain - Yahoo Finance Yahoo! Finance Canada...",
+        "sources": [
+          {
+            "title": "Lumentum Holdings Inc. Common Stock (LITE) Stock Price and Data - Business Insider",
+            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5FOGNRUE5wLUg2ZFpRQ3VUQlpzV0VhUUJkeXRJdnVjN2pFY09lb2dlZnFKN3dmLUx5VkdxYVJtS0x1dWxpR2RBSmxkWGxzQTJrU3pvWVlRczN4a25Xb01lUmkxRXNHUTV4?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Lumentum: With Or Without Marvell, This Is Not The End (NASDAQ:LITE) - Seeking Alpha",
+            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPY1dXODhHVXdRSTFCY2VrUmhOLW1FRW5SQ25qSGE1Vmp4b1Q3cTZleXpnS0M2NXBaY0FwalhXMUM4dEU2VnZuUTE2a2ttbU85aml2WTNiYnJCYlNFNGplV3VSN3p1bFVzdlVvdzljS05lOTdiblJSaE04RnlIR2RyQ2VxM0Z1OWVxMzkxN1U4R21BUTA?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Lumentum Holdings Inc. (LITE) Options Chain - Yahoo Finance - Yahoo! Finance Canada",
+            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcTV6REdLSkdMcjVhVGQxVWV3WVpuNXJGM2NzXzNoZUtpTzV2QllQU3VTZHBBOEdqYktlc0tkWVpOUGp1Ul9rSU8taXNnOVlKVExZWVpOSXBMWXk5d21FNUtENWJtV2gtd0FpOEJJR1k4dmh0RGZZT3h3RnRjbmhBYUpMVEZGcW12SUc1U0otSVRpQQ?oc=5",
+            "provider": "Google News"
+          }
+        ]
+      },
+      {
+        "ticker": "INTC",
+        "name": "Intel Corporation",
+        "price": 57.07,
+        "changePercent": -1.6,
+        "summary": "[AI 요약 대기 중 - 아래 원문 데이터 포함]\n\n- Intel Corp (INTC) Stock Price and Data - Business Insider: Intel Corp (INTC) Stock Price and Data Business Insider...\n- Intel Corp (INTC.F) | Stock Price & Latest News - Reuters: Intel Corp (INTC.F) | Stock Price & Latest News Reuters...\n- Is Trending Stock Intel Corporation (INTC) a Buy Now? - Yahoo Finance: Is Trending Stock Intel Corporation (INTC) a Buy Now? Yahoo Finance...",
+        "sources": [
+          {
+            "title": "Intel Corp (INTC) Stock Price and Data - Business Insider",
+            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9FbmZhTEk0WTNOOUdub2tBZUVEbWp5QXE5MVd4WnZIcDBlRjdWdVpyNDhKc3EwaVJCTXREZzAwdXNmOWVzY2VlVFExc01Rb3hJRl9RZVIxMWtTZk91a3RmdjkxTzJORkJW?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Intel Corp (INTC.F) | Stock Price & Latest News - Reuters",
+            "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5uZDRqRTdmQmdvZkV0cF9QenBiX3NTODRweFdOdlo5YXdnYWV2UWdpX29KdjRHNE41UG9ORF9OSzRpVDlHQlJPMlExb3lBZU04RThCeTBQd3pZbjlNWXIxS0RfajdkNFdxaDhhYUdn?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Is Trending Stock Intel Corporation (INTC) a Buy Now? - Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOd1A5b1JTdWwwSl9QUnc1SGplbU1WVlNoWlVoRjBLcFYxVE9zV2ZDUlpOa2ZKNkk0em5NcnE1VEZNOE1VRWpPcGRCcUd1dGpQVjlqMk5pUzc0YnJEbjVhcDNCcDVEcTV1QVhmSWhxd1NPcGJvd1h4dmpRYzhTckZyZy1mZUZBWWcxQ1RfdEJsSGJ1ZENRSTE5QTlRazNraUJ2aXAycg?oc=5",
+            "provider": "Google News"
+          }
+        ]
+      },
+      {
+        "ticker": "AMD",
+        "name": "Advanced Micro Devices, Inc.",
+        "price": 481.1,
+        "changePercent": -1.34,
+        "summary": "[AI 요약 대기 중 - 아래 원문 데이터 포함]\n\n- Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027. - The Motley Fool: Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027. The Motley Fool...\n- Advanced Micro Devices (AMD), Why Is Fresh Attention Building Around It? - Yahoo Finance: Advanced Micro Devices (AMD), Why Is Fresh Attention Building Around It? Yahoo Finance...\n- AMD’s Data Center Opportunity Could Be Bigger Than Its CPU Business - 24/7 Wall St.: AMD’s Data Center Opportunity Could Be Bigger Than Its CPU Business 24/7 Wall St....",
+        "sources": [
+          {
+            "title": "Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027. - The Motley Fool",
+            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUGphYWlldkhSVHdfTi1DcVZFd21ua0V6SnB2aWxZamZVMlVLWHlQU0xrQlNSQXg3VnZvbUJYNHRtZkMzQUI4aDN3Ymw3ajVoNDdsbXhGV1kxWmN6UTFDWmg5MWZkUm1PWmRnVV8xMjF6czdVTEs4MWU1TkdxcWFwNXNYMTA1LXU2WjJwZ0NwUDM1R3c0eFVHZzFBRjZDN0xlMlh0SjR3?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Advanced Micro Devices (AMD), Why Is Fresh Attention Building Around It? - Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVUY2SVVkWV84Z1Z1MWNDcHhqb0YtaEpUNm9KbG43WUUyc1lkZGZYZldrMjJmUGtMblFWMWZRS0VZOU5vc0gxek1seXRsdDVuZ09KU3FrMHZybURyVE12NmR3QzEzbXVkM1JQN0tTWTNGaG5XQUd1VS1nenptYnpTLTdqaFg4MF80QkJkOTJDYjlLZ2hrTVRyb1ZUSQ?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "AMD’s Data Center Opportunity Could Be Bigger Than Its CPU Business - 24/7 Wall St.",
+            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRVlaUG8yMzhjV3ZFa3M3RmN0M3pPazE1Vi03eUtBVlBUaXdNSDdkbEJuMTRKTHdNMnJuM3ItS0gzRHhLV1BhSFRHN3RlWTVXNHhoZ3pZMnBNTGhXSFBraDhhUXh5eWUtN19FZFdkYVRzVkQyZVNvM1l4cFBTVEJaQ1BaQkFQdXUzU2dCai1kS0ZHd1p0bFBfSEFON0NpVDZ1d3VHU0sxMFcxcjRtR1ZR?oc=5",
+            "provider": "Google News"
+          }
+        ]
+      },
+      {
+        "ticker": "MU",
+        "name": "Micron Technology, Inc.",
+        "price": 760.19,
+        "changePercent": -1.41,
+        "summary": "[AI 요약 대기 중 - 아래 원문 데이터 포함]\n\n- Micron Technology, Inc. (MU) Stock Price and Data - Business Insider: Micron Technology, Inc. (MU) Stock Price and Data Business Insider...\n- Investors Heavily Search Micron Technology, Inc. (MU): Here is What You Need to Know - Yahoo Finance: Investors Heavily Search Micron Technology, Inc. (MU): Here is What You Need to Know Yahoo Finance...\n- Micron: Don't Believe The Pricing Projections (NASDAQ:MU) - Seeking Alpha: Micron: Don't Believe The Pricing Projections (NASDAQ:MU) Seeking Alpha...",
+        "sources": [
+          {
+            "title": "Micron Technology, Inc. (MU) Stock Price and Data - Business Insider",
+            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE11S2FMbmtCZlFTbGpjVFlZNzN5b1o2RG5UM0hlS0t3MGxEbmtpM001NnRaeDdqMFhmOFdxZUhpaGVxZGotVC1yWHNWSWQ3T0tEcGpZMVRHVnNHSDdOMWJuY3d6QzhoUQ?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Investors Heavily Search Micron Technology, Inc. (MU): Here is What You Need to Know - Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMG95OXR2dDhSN29rVVdZX0FtSHhGd3NLdWw2TDJzQmxwaXdrZEM2TXlaTFB0cEJhQklHN1lKR1djVUs5NmJkZS1sVkp6c0JBS2lqM3Q2UG9jRlpZeFVNd1dDcms4UkFSMGlucHVZRXFnV1dEY3VkMGtGTnZ4N083aXBmLVBRazc4OVZ4c3p4U1FyN3gwUVRTakpTQm9qUW12V2dNczJ3YzlLNXc?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Micron: Don't Believe The Pricing Projections (NASDAQ:MU) - Seeking Alpha",
+            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRGpHb0pDQlJFUXFSTXJtWEg4LVJRNlljUGpBZXlkYWxxNUE1X3QtVzFPdk1BVFVtWnowSFBVUklreGNFdlVOUHhwUkNyLTZHOGlRYS1VODBBRXRzd0V1aTF5QkpNVHI4UXd3MG0xUHJXN283SzVyVU1pZ1YwSW5mcWVXOW1GclJrVERBVQ?oc=5",
+            "provider": "Google News"
+          }
+        ]
+      }
+    ]
+  },
   "2026-12-27": {
     "date": "2026-12-27",
     "lastUpdated": "01:16 AM KST",
