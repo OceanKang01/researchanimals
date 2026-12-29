@@ -21,6 +21,108 @@
       "earningsDate": "2027-03-24 AMC (마감 후)"
     }
   ],
+  "2026-12-29": {
+    "date": "2026-12-29",
+    "lastUpdated": "04:09 AM KST",
+    "summaries": [
+      {
+        "ticker": "LITE",
+        "name": "Lumentum Holdings Inc.",
+        "price": 633.54,
+        "changePercent": 0.19,
+        "summary": "[AI 요약 대기 중 - 아래 원문 데이터 포함]\n\n- Lumentum: With Or Without Marvell, This Is Not The End (NASDAQ:LITE) - Seeking Alpha: Lumentum: With Or Without Marvell, This Is Not The End (NASDAQ:LITE) Seeking Alpha...\n- Lumentum Holdings Inc. (LITE) Options Chain - Yahoo Finance - Yahoo! Finance Canada: Lumentum Holdings Inc. (LITE) Options Chain - Yahoo Finance Yahoo! Finance Canada...\n- Why Is Lumentum Stock Falling Tuesday? - Benzinga: Why Is Lumentum Stock Falling Tuesday? Benzinga...",
+        "sources": [
+          {
+            "title": "Lumentum: With Or Without Marvell, This Is Not The End (NASDAQ:LITE) - Seeking Alpha",
+            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPY1dXODhHVXdRSTFCY2VrUmhOLW1FRW5SQ25qSGE1Vmp4b1Q3cTZleXpnS0M2NXBaY0FwalhXMUM4dEU2VnZuUTE2a2ttbU85aml2WTNiYnJCYlNFNGplV3VSN3p1bFVzdlVvdzljS05lOTdiblJSaE04RnlIR2RyQ2VxM0Z1OWVxMzkxN1U4R21BUTA?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Lumentum Holdings Inc. (LITE) Options Chain - Yahoo Finance - Yahoo! Finance Canada",
+            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcTV6REdLSkdMcjVhVGQxVWV3WVpuNXJGM2NzXzNoZUtpTzV2QllQU3VTZHBBOEdqYktlc0tkWVpOUGp1Ul9rSU8taXNnOVlKVExZWVpOSXBMWXk5d21FNUtENWJtV2gtd0FpOEJJR1k4dmh0RGZZT3h3RnRjbmhBYUpMVEZGcW12SUc1U0otSVRpQQ?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Why Is Lumentum Stock Falling Tuesday? - Benzinga",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQ0toWDZzYndmR29zUlU1aDBKeTR3RkxLLW01S09fZnQ3UXpfeHB3aFE3WmVVS2VIMnI1cjFEMFZzZHRxU3M2X0tuTGZyQm5aWWNqbnpTbncxazVKODkweFZsMzNQYVBXczlfZVN6bnlLNVpkNW1jTlFrYlZCYUpWUklnLWJEX3JsZG54YWJQcnNQNV9vbTVKaGV0Qy1tUlk?oc=5",
+            "provider": "Google News"
+          }
+        ]
+      },
+      {
+        "ticker": "INTC",
+        "name": "Intel Corporation",
+        "price": 58.44,
+        "changePercent": 2.4,
+        "summary": "[AI 요약 대기 중 - 아래 원문 데이터 포함]\n\n- INTC Stock Drop – Robbins LLP Reminds Investors They May Be - GlobeNewswire: INTC Stock Drop – Robbins LLP Reminds Investors They May Be GlobeNewswire...\n- Intel Corp (INTC.F) | Stock Price & Latest News - Reuters: Intel Corp (INTC.F) | Stock Price & Latest News Reuters...\n- Why Is Intel Stock Falling Monday? - Benzinga: Why Is Intel Stock Falling Monday? Benzinga...",
+        "sources": [
+          {
+            "title": "INTC Stock Drop – Robbins LLP Reminds Investors They May Be - GlobeNewswire",
+            "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQd3NhbXd2NDVkZy1GUjlpRWhqbFVPY1BNUHRjanRsM3Z1ZTVfUGJkeThkM0FNTHM4ZWpzM1ZrMEgyWG8wS0ptNTIwZkU0VXlGSlRoWGhnZ0NyZGl2bjhxQjYxSFZzUFQ1TG5QUzRfekJrdHJlRUhLcHFkN3c5ZUNQbk5PTjQtOTQ2OWZndVFaS2hKNmtVNDdDOVR6ekw3SXhfcXgzUWlUUWlTTm5ocU9DNTBrdDdRczJsLU5VYUZIWElJZVdCTXk1SzJ2NGdhdG9hTFJyYURINUdfVUhFOEp2ZkJqR3pRSjNETXdWRXZSeXNaZXR1bjhQUG51blloalM0R3d2RXdSQTNjalZiM3U2aFBQb29wdmNRLWlpQXhnQnJWSkpVWk04Mw?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Intel Corp (INTC.F) | Stock Price & Latest News - Reuters",
+            "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5uZDRqRTdmQmdvZkV0cF9QenBiX3NTODRweFdOdlo5YXdnYWV2UWdpX29KdjRHNE41UG9ORF9OSzRpVDlHQlJPMlExb3lBZU04RThCeTBQd3pZbjlNWXIxS0RfajdkNFdxaDhhYUdn?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Why Is Intel Stock Falling Monday? - Benzinga",
+            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZzhDbHpmeGNPVHY3QzZGc0cyODNnM0U1T1BwMkRVOHVLcVVzbE5iVk5SeFlLanVFME15S0pJcksyclhxNDVvdVF4c193ZUhXdzFlbGlOTTdZbkR4Nm1lWkQwTTBJbmFHWFktUG5JbUUyd2p5UUhoMFotc0haNTVEdHFrRVV2QkMzQkw5OFhGWE00Zw?oc=5",
+            "provider": "Google News"
+          }
+        ]
+      },
+      {
+        "ticker": "AMD",
+        "name": "Advanced Micro Devices, Inc.",
+        "price": 484.13,
+        "changePercent": 0.63,
+        "summary": "[AI 요약 대기 중 - 아래 원문 데이터 포함]\n\n- AMD CEO Lisa Su Sold $16 Million of Stock Earlier This Month. Shares Are Still Up 120% This Year Despite a 7% Weekly Slide - Yahoo Finance: AMD CEO Lisa Su Sold $16 Million of Stock Earlier This Month. Shares Are Still Up 120% This Year Despite a 7% Weekly Slide Yahoo Finance...\n- Advanced Micro Devices (AMD) Stock Is Down 26% Heading Into 2027. Should You Buy the Dip, or Run for the Hills? - The Motley Fool: Advanced Micro Devices (AMD) Stock Is Down 26% Heading Into 2027. Should You Buy the Dip, or Run for the Hills? The Motley Fool...\n- AMD Stock Is Up 125% in 2026, and a New AI Agent Test Hands It Another Win Over Intel - 24/7 Wall St.: AMD Stock Is Up 125% in 2026, and a New AI Agent Test Hands It Another Win Over Intel 24/7 Wall St....",
+        "sources": [
+          {
+            "title": "AMD CEO Lisa Su Sold $16 Million of Stock Earlier This Month. Shares Are Still Up 120% This Year Despite a 7% Weekly Slide - Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTFJtT0RxOXdDakxGdHhnVDE3UmFvb0ZFRzZFOGJMQkF6d0g2MEdXMnNOTktqY010QWVOYmZPSlB6Y2Y1SHJVanZVaDNLdElQMjJzV3lDN1ZGeGxMQzlPQzJHWnB6Z09mYURTTGl1aTM5M3hCQVpob1BNYlo1bnQ1QzhsRTJxUHJSU1RvVnNR?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Advanced Micro Devices (AMD) Stock Is Down 26% Heading Into 2027. Should You Buy the Dip, or Run for the Hills? - The Motley Fool",
+            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQUZDT3lLTzR0NUhYcTRhbHM3OUY3RWYwUmRZR1dHUk1BSGlrTVdjbGtUZ1F5c0ZlRzlvanpUb1R5d3VEQ3hGTU0wOVk0RXVxZUZTaFkyM1BuLXNNMHZzcWtHM18zZzA1LWVjY0FSNWhYSWVCNHNReW5DOE9SdkgwWjhpMEN1OUpXbDVJSGx5NzN4bURsZEJ5dlNJZGlkc3hGanEwZDNGVzQteUxUQjF6Qm1EOVM?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "AMD Stock Is Up 125% in 2026, and a New AI Agent Test Hands It Another Win Over Intel - 24/7 Wall St.",
+            "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPU1FwSXIxS3pCeHZFLXhNWnJIR0JiX014XzJ3MWo3Yzl6VGx4bjBVYUtWcktBWWpxMnZYc2ZMMkFHdGtRT3ltUUZRZTJlNGtUaGZLY044dFlnWlNPWWNYdmdlajI3Z1ZjRXJlajdnVklUNEZkSVB1dmZ0S2FhcEVWUHlvSmZRQWw1QXBVVE03d3JnSURkMEVCSzN4a0U4QklUUlY1ZHFBVDlLQWRsalBkWjRRVVJUV1A2dGtGWG1pMG50OHJnNXc?oc=5",
+            "provider": "Google News"
+          }
+        ]
+      },
+      {
+        "ticker": "MU",
+        "name": "Micron Technology, Inc.",
+        "price": 746.26,
+        "changePercent": -1.81,
+        "summary": "[AI 요약 대기 중 - 아래 원문 데이터 포함]\n\n- Micron Technology Inc (MTE.MU) Seasonal returns chart - Yahoo Finance Australia: Micron Technology Inc (MTE.MU) Seasonal returns chart Yahoo Finance Australia...\n- Micron's Biggest AI Windfall May Come From Conventional DRAM (NASDAQ:MU) - Seeking Alpha: Micron's Biggest AI Windfall May Come From Conventional DRAM (NASDAQ:MU) Seeking Alpha...\n- Micron Technology (MU) Down 1.8%, Now Undervalued? - GuruFocus: Micron Technology (MU) Down 1.8%, Now Undervalued? GuruFocus...",
+        "sources": [
+          {
+            "title": "Micron Technology Inc (MTE.MU) Seasonal returns chart - Yahoo Finance Australia",
+            "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1SY3dnMFF6NHJvbUE4bGY1M0ItT0ZhdkoyZHRidF9kZ0NtWVNpN1VTVkdCYzNFZ3FNQkZETnc3OFlWaHl0V2dDUzRRalMyQmlMV09scWtfenVXOEdpaG5rRW5DWl8?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Micron's Biggest AI Windfall May Come From Conventional DRAM (NASDAQ:MU) - Seeking Alpha",
+            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRVp0cmVGbGxqVnhDcXNaa0h6SUJIbDg5bGJXaWxkMXI1Nmp6dzM0Z1ZuTGxJaG9waS1MaWxSOG5WbzNuMldYVnI3ZGMxT1dhcVdQeXRZNzZBRlF5U1prd3N6c0VQWFFaRGJRNG5tSUkzS1BEdWtYVkdKVlRXLVp3eFRqVDVXMWhKbV9KLS1Eck1FUTR3ZlZtUTN0blh6aHB2?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Micron Technology (MU) Down 1.8%, Now Undervalued? - GuruFocus",
+            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdzgwRGk3R1lSc0FyUVROZng5bnlTNWpaYU1vdUtWZEc5R292OWk2dloxYk9ZcjJnWmxRYk1SSUdMblc4bVotT21rOHFsT0N4bGluLUU0YUxrWmVXc3N2Z252SGxjOWQ3LXhpalNzUGZZX0drUWJEV3JPX1pHRllpOTRzTlFLYzdIbnNr?oc=5",
+            "provider": "Google News"
+          }
+        ]
+      }
+    ]
+  },
   "2026-12-28": {
     "date": "2026-12-28",
     "lastUpdated": "01:58 AM KST",
