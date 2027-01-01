@@ -21,6 +21,108 @@
       "earningsDate": "2027-03-24 AMC (마감 후)"
     }
   ],
+  "2027-01-01": {
+    "date": "2027-01-01",
+    "lastUpdated": "02:31 AM KST",
+    "summaries": [
+      {
+        "ticker": "LITE",
+        "name": "Lumentum Holdings Inc.",
+        "price": NaN,
+        "changePercent": NaN,
+        "summary": "[AI 요약 대기 중 - 아래 원문 데이터 포함]\n\n- Lumentum (LITE) Gained 11 Hedge Fund Holders in Q3 Before Marvell’s Buyout Offer - Yahoo Finance: Lumentum (LITE) Gained 11 Hedge Fund Holders in Q3 Before Marvell’s Buyout Offer Yahoo Finance...\n- Lumentum: With Or Without Marvell, This Is Not The End (NASDAQ:LITE) - Seeking Alpha: Lumentum: With Or Without Marvell, This Is Not The End (NASDAQ:LITE) Seeking Alpha...\n- Lumentum's Component Business Accelerates: Can It Beat AAOI and FN? - TradingView: Lumentum's Component Business Accelerates: Can It Beat AAOI and FN? TradingView...",
+        "sources": [
+          {
+            "title": "Lumentum (LITE) Gained 11 Hedge Fund Holders in Q3 Before Marvell’s Buyout Offer - Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMEtvbGpNTUdWZXVtMU9mcHlMaG05Tm5zR3VFeGw5eHdNMzZQU3Uta1A4MzJ4VE5PMjhtUmdhVVpXdjFNSUUwZ2tIUUtDWkloeEI5Mlc1XzA3V1luQVRFdFk1TW1GUkpKd3Q1dmpwMjQtNTZwUlFzWjVVamI3aHJzRjVUVzdVV0JZN0taamR3NjlCZHNBcXdCSzhR?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Lumentum: With Or Without Marvell, This Is Not The End (NASDAQ:LITE) - Seeking Alpha",
+            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPY1dXODhHVXdRSTFCY2VrUmhOLW1FRW5SQ25qSGE1Vmp4b1Q3cTZleXpnS0M2NXBaY0FwalhXMUM4dEU2VnZuUTE2a2ttbU85aml2WTNiYnJCYlNFNGplV3VSN3p1bFVzdlVvdzljS05lOTdiblJSaE04RnlIR2RyQ2VxM0Z1OWVxMzkxN1U4R21BUTA?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Lumentum's Component Business Accelerates: Can It Beat AAOI and FN? - TradingView",
+            "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNR0lFUFBBbHFDZ0V1V2h2QmhHY2RweXdhdVRSbk1meDUzYnd4OWlpbzlRaUh2RUd1RFk5YWx4bDMzVDQyNkZKeDRtWnlQS0hBclNuS1Z1bWRJeW1WVXo3d0lZeXpsbElBWUI1Wk56SjQ1ci1oZ2Z3YVlUZVFVc1BfYXVPYS1lUDlJVHdfMjZPZ0dTZ2VjM05zaXYzQUZjNkpyODNxblNUT0lzcFBwOVlTeTVXQmhBM1VraTYyQlFB?oc=5",
+            "provider": "Google News"
+          }
+        ]
+      },
+      {
+        "ticker": "INTC",
+        "name": "Intel Corporation",
+        "price": NaN,
+        "changePercent": NaN,
+        "summary": "[AI 요약 대기 중 - 아래 원문 데이터 포함]\n\n- INTC: Intel Corporation filed SEC Form 8-K: Leadership Update - Quantisnow: INTC: Intel Corporation filed SEC Form 8-K: Leadership Update Quantisnow...\n- Intel Corporation (INTC.NE) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada: Intel Corporation (INTC.NE) Seasonal Returns Chart - Yahoo Finance Yahoo! Finance Canada...\n- INTC Shareholder Alert: Intel Corporation Securities Class Action Lawsuit - Investors Should Contact SueWallSt - PR Newswire: INTC Shareholder Alert: Intel Corporation Securities Class Action Lawsuit - Investors Should Contact SueWallSt PR Newswire...",
+        "sources": [
+          {
+            "title": "INTC: Intel Corporation filed SEC Form 8-K: Leadership Update - Quantisnow",
+            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQV3YtMGhWb1RGVHFuTWlTUVB0OHJHTzdMRkpRUnZZRVBiRXUxUFNYejd2LTllVUVfSzhlUmtHQi1PRFRhRG1VcTNnUjJ3cExpdy1uSmVvRzNiRUFpREFteVJNVnVfeWVHWnp4aXJVZjg0elpkeTgyZkJ4cUxjbDlGWWc0aTJFUXQxYTJVdW92UU5XVVJVVklIUG1iX1lxUQ?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Intel Corporation (INTC.NE) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
+            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBURjhQSXdNTU5XVlRfTzd2OHA1MG1xMDF1Uzh3by1EU1duM2lIUVcyNTNKMU9FYk9OSGY3TG1mUnhncjBvckY4SGl5RzY1cHExZjZXdE1hZzM2WG1aX3FUWXItbVhQZw?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "INTC Shareholder Alert: Intel Corporation Securities Class Action Lawsuit - Investors Should Contact SueWallSt - PR Newswire",
+            "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQQm5XUC1UT1lJMFl3YmxsU0JSR285Ml8zQUZmekxMT3ZfRFhCVHBQdEx5cFFPbTBWQWVTNnoxVHhScW9meHpRSUFDTXJSZWd0dU9yRGpYNlp0Rnhpa2xqSlh0X2Ric1duV1RUVkZOWW5jRGIxLUhJZkxDdjlLMWdPbjFvZjNfTnF2OVJMZzN6c0FLN0Rub2g1NU9na1FOcmFkNEJnbm5JMHR0UVp4SWFGMkZmN0NkS2FJbDlBYWpvSDBYZC1XZ202d2Zsb084dGFHa3J4ZDFWTTVlNmlEWlN6Z2s2ODVlV1RJeFhiUGxkV29vMzM0MHhSTg?oc=5",
+            "provider": "Google News"
+          }
+        ]
+      },
+      {
+        "ticker": "AMD",
+        "name": "Advanced Micro Devices, Inc.",
+        "price": NaN,
+        "changePercent": NaN,
+        "summary": "[AI 요약 대기 중 - 아래 원문 데이터 포함]\n\n- AMD vs. Intel: Here’s the 1 I’d Buy Heading Into 2027 - The Motley Fool: AMD vs. Intel: Here’s the 1 I’d Buy Heading Into 2027 The Motley Fool...\n- AMD Stock Has Beaten Nvidia Stock This Year. Can It Crush Its Rival Once Again in 2027? - Yahoo Finance: AMD Stock Has Beaten Nvidia Stock This Year. Can It Crush Its Rival Once Again in 2027? Yahoo Finance...\n- 'AMD Venice Will Blow the Rest of the Market Out of the Water,' Says SemiAnalysis' Sagar Kumathe. AMD Is Up 118% This Year as AI Agents Lift CPU Demand - 24/7 Wall St.: 'AMD Venice Will Blow the Rest of the Market Out of the Water,' Says SemiAnalysis' Sagar Kumathe. AMD Is Up 118% This Year as AI Agents Lift CPU Demand 24/7 Wall St....",
+        "sources": [
+          {
+            "title": "AMD vs. Intel: Here’s the 1 I’d Buy Heading Into 2027 - The Motley Fool",
+            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOGlrSEFSR0d4XzI3dHRYX1RpSmZrT0w2dDRHYnJqR2dzZ0pOWVlSMHgzY1ByY3kxMWEyUXdBNWtRYWk4VGFlQ3l3ZV9uOV90VFVDQUdmRzJUQlFDZDBILWlKN2lrclZJRjZRVUJ1RFJnUHh4SjZRdnYxRDZNVmpLTTlteVFwa1RZUVF5cFc3R1RTUTV0V1VsYmR3?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "AMD Stock Has Beaten Nvidia Stock This Year. Can It Crush Its Rival Once Again in 2027? - Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZGcycjFlMF9zbVN4dV90RWhOd1BmeUZzeXJoYVdTUTg3SjlDMTRRSUJ3Wmh4OXdPREZDd1c5WURRamxCTWtwaHhCSVJSTFpSbjRReWdGTHh6aXAwclVpLTEwalRRZHNlb3MyZUs3a3BkNlNfWmdFdDB4RElETU5Ma29IdkpwS01zVFh1TVlYelcxSHlyT3JWak9n?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "'AMD Venice Will Blow the Rest of the Market Out of the Water,' Says SemiAnalysis' Sagar Kumathe. AMD Is Up 118% This Year as AI Agents Lift CPU Demand - 24/7 Wall St.",
+            "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQMW9oMXVYNEFZZUhaSXo5bUZRazBPT2ZxdEZQbVl5clQ2cmRncXpLUTBtcm9WSUxIZHJSV2NZT1MySGJ3dUZRLTFzTlJSVUxYTlIzZkVCaWZjUm9vQ1pHOFZValNKZTVkWWdaSF9HSi1kOW1lMU82aWRJdFRMeXNUTUJBU3QxQjB1LXUyaXpkRXhmSm5xR1FuYUtrOFNndkxZRXYwaU5ROThHRWJMdnh1ZGtVdzFzcmtSdE1ZVWU0MS1yWTNpSV9YV3c0TVB1TnFScUgwV2ZIZFd4S0F6SWp4eDhhaEl6ckh0bE1DSkJjSEtGZGlSMlVnOXpPOUF5WDRjeWFYbGcxZHljai1ickNlWnpCRG1BS2Fl?oc=5",
+            "provider": "Google News"
+          }
+        ]
+      },
+      {
+        "ticker": "MU",
+        "name": "Micron Technology, Inc.",
+        "price": NaN,
+        "changePercent": NaN,
+        "summary": "[AI 요약 대기 중 - 아래 원문 데이터 포함]\n\n- Micron Technology (MU) Keeps Declining. Here’s What’s Happening - Yahoo Finance: Micron Technology (MU) Keeps Declining. Here’s What’s Happening Yahoo Finance...\n- Micron Technology (NASDAQ:MU) Delivers High Growth and Improving Fundamentals Across Earnings, Sales, and Cash Flow - ChartMill: Micron Technology (NASDAQ:MU) Delivers High Growth and Improving Fundamentals Across Earnings, Sales, and Cash Flow ChartMill...\n- Micron stock on track for first 9-day losing streak since 2015 (MU) - Seeking Alpha: Micron stock on track for first 9-day losing streak since 2015 (MU) Seeking Alpha...",
+        "sources": [
+          {
+            "title": "Micron Technology (MU) Keeps Declining. Here’s What’s Happening - Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOWYyM09icUh2X3BkX1RhNzVUUFMtaklJMGItcFlKbUd4Z3JBN2lLZ19EREk5Skh6NXhhM0VsYzc2WnFxOVJES2VNbV82ajBkdmdHME1KNy1kWG9IUzJhaGtnMGh0S2RNNkNqOTVFemFValhNRlJpbUNqX0VjQUV5NHpSRUViU2hOSFlMSUpCRzY0dWljYTdudmUySm15bFdMOHpJ?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Micron Technology (NASDAQ:MU) Delivers High Growth and Improving Fundamentals Across Earnings, Sales, and Cash Flow - ChartMill",
+            "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOVmVPdTgxSE5SOS1rRFFzWklGdnhTb3I3eUZwdjJpN0lMWEFQRHU2MFJ3SkhDakJPRm0ySHpndV9wdWxfeXlVVjFLXzJVSnMwTjlrRjBxaFFfVUJfZnBNa1dWeHFUb2Vkd3BNNHNxQ1lrczkzRmpjUldCa3k0bFFvM25aYWFGTnZuRDZ1Y1ZFX1A3M1VNZ3lTX01kTWV3ZlhRTG14SjNzTXNRbEotWFVEYmk2Tmc5S1BjSkROZlota3QtNmlvZnNhSkxibE1zNHkzenpJZFNKUmRyYmFJcUxZYUhHaEQ1NmRtTWY4bUw3ZGZ0dw?oc=5",
+            "provider": "Google News"
+          },
+          {
+            "title": "Micron stock on track for first 9-day losing streak since 2015 (MU) - Seeking Alpha",
+            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdHFpS25UeGhJblNHeEZKcTU5ajdHTi1lTGNCZjlzaTlhR1oxcklDX2pHLThYZVNtekNHZGJ2N0pXVmlvTEd5U00tQWhGM0puQ3dfSGFyV0F6ZENtWE1zd2ZOVU9vRXU0cHlMR3VEcVRSOFFnM19NS1FWdHcwa0g1TGtvM3FCUzdyUGt5dU04RGxVV3pqN3pVbE5COWswaTUyRUE?oc=5",
+            "provider": "Google News"
+          }
+        ]
+      }
+    ]
+  },
   "2026-12-31": {
     "date": "2026-12-31",
     "lastUpdated": "02:18 AM KST",
